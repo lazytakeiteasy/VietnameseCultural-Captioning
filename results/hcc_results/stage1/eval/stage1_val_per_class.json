@@ -1,0 +1,4158 @@
+{
+  "category": {
+    "n": 4255,
+    "accuracy": 0.8021151586368978,
+    "macro_precision": 0.7982633643689918,
+    "macro_recall": 0.7986099536212441,
+    "macro_f1": 0.7977152852450945,
+    "n_classes_in_eval": 12,
+    "per_class": [
+      {
+        "id": 0,
+        "name": "Ẩm thực",
+        "support": 441,
+        "precision": 0.9096774193548387,
+        "recall": 0.9591836734693877,
+        "f1": 0.933774834437086
+      },
+      {
+        "id": 1,
+        "name": "Đời sống hằng ngày",
+        "support": 444,
+        "precision": 0.7769607843137255,
+        "recall": 0.713963963963964,
+        "f1": 0.7441314553990611
+      },
+      {
+        "id": 2,
+        "name": "Giao thông",
+        "support": 222,
+        "precision": 0.8679245283018868,
+        "recall": 0.8288288288288288,
+        "f1": 0.847926267281106
+      },
+      {
+        "id": 3,
+        "name": "Kiến trúc",
+        "support": 446,
+        "precision": 0.8360995850622407,
+        "recall": 0.9035874439461884,
+        "f1": 0.8685344827586208
+      },
+      {
+        "id": 4,
+        "name": "Lễ hội",
+        "support": 358,
+        "precision": 0.6805555555555556,
+        "recall": 0.6843575418994413,
+        "f1": 0.6824512534818941
+      },
+      {
+        "id": 5,
+        "name": "Nhạc cụ",
+        "support": 206,
+        "precision": 0.8647342995169082,
+        "recall": 0.8689320388349514,
+        "f1": 0.8668280871670702
+      },
+      {
+        "id": 6,
+        "name": "Phong cảnh",
+        "support": 439,
+        "precision": 0.8466666666666667,
+        "recall": 0.8678815489749431,
+        "f1": 0.8571428571428572
+      },
+      {
+        "id": 7,
+        "name": "Thể thao truyền thống",
+        "support": 365,
+        "precision": 0.8493150684931506,
+        "recall": 0.8493150684931506,
+        "f1": 0.8493150684931505
+      },
+      {
+        "id": 8,
+        "name": "Thủ công mỹ nghệ",
+        "support": 297,
+        "precision": 0.7364864864864865,
+        "recall": 0.734006734006734,
+        "f1": 0.7352445193929175
+      },
+      {
+        "id": 9,
+        "name": "Trang phục",
+        "support": 372,
+        "precision": 0.8439897698209718,
+        "recall": 0.8870967741935484,
+        "f1": 0.8650065530799477
+      },
+      {
+        "id": 10,
+        "name": "Trò chơi dân gian",
+        "support": 370,
+        "precision": 0.6825396825396826,
+        "recall": 0.581081081081081,
+        "f1": 0.6277372262773723
+      },
+      {
+        "id": 11,
+        "name": "Văn hoá dân gian",
+        "support": 295,
+        "precision": 0.6842105263157895,
+        "recall": 0.7050847457627119,
+        "f1": 0.6944908180300501
+      }
+    ]
+  },
+  "object": {
+    "n": 4255,
+    "accuracy": 0.5783783783783784,
+    "macro_precision": 0.5714194352531569,
+    "macro_recall": 0.5762352581411987,
+    "macro_f1": 0.560251336286004,
+    "n_classes_in_eval": 505,
+    "per_class": [
+      {
+        "id": 0,
+        "name": "banh bao",
+        "support": 8,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": 1,
+        "name": "banh bot lọc",
+        "support": 15,
+        "precision": 0.875,
+        "recall": 0.9333333333333333,
+        "f1": 0.9032258064516129
+      },
+      {
+        "id": 2,
+        "name": "banh chay",
+        "support": 7,
+        "precision": 0.3333333333333333,
+        "recall": 0.2857142857142857,
+        "f1": 0.30769230769230765
+      },
+      {
+        "id": 3,
+        "name": "banh chung gù",
+        "support": 8,
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1": 0.75
+      },
+      {
+        "id": 4,
+        "name": "banh chung Tet",
+        "support": 9,
+        "precision": 0.5,
+        "recall": 0.4444444444444444,
+        "f1": 0.47058823529411764
+      },
+      {
+        "id": 5,
+        "name": "banh cuốn",
+        "support": 6,
+        "precision": 0.5714285714285714,
+        "recall": 0.6666666666666666,
+        "f1": 0.6153846153846153
+      },
+      {
+        "id": 6,
+        "name": "banh căn Phan Thiet",
+        "support": 8,
+        "precision": 0.875,
+        "recall": 0.875,
+        "f1": 0.875
+      },
+      {
+        "id": 7,
+        "name": "banh day",
+        "support": 10,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6666666666666665
+      },
+      {
+        "id": 8,
+        "name": "banh flan",
+        "support": 13,
+        "precision": 1.0,
+        "recall": 0.9230769230769231,
+        "f1": 0.9600000000000001
+      },
+      {
+        "id": 9,
+        "name": "banh gai",
+        "support": 9,
+        "precision": 0.6666666666666666,
+        "recall": 0.8888888888888888,
+        "f1": 0.761904761904762
+      },
+      {
+        "id": 10,
+        "name": "banh gio",
+        "support": 11,
+        "precision": 0.7272727272727273,
+        "recall": 0.7272727272727273,
+        "f1": 0.7272727272727273
+      },
+      {
+        "id": 11,
+        "name": "banh in",
+        "support": 5,
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001
+      },
+      {
+        "id": 12,
+        "name": "banh it",
+        "support": 13,
+        "precision": 0.6666666666666666,
+        "recall": 0.7692307692307693,
+        "f1": 0.7142857142857142
+      },
+      {
+        "id": 13,
+        "name": "banh khọt",
+        "support": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": 14,
+        "name": "banh mi Việt Nam",
+        "support": 11,
+        "precision": 0.9090909090909091,
+        "recall": 0.9090909090909091,
+        "f1": 0.9090909090909091
+      },
+      {
+        "id": 15,
+        "name": "banh pia",
+        "support": 7,
+        "precision": 0.6666666666666666,
+        "recall": 0.8571428571428571,
+        "f1": 0.75
+      },
+      {
+        "id": 16,
+        "name": "banh ran",
+        "support": 10,
+        "precision": 0.5882352941176471,
+        "recall": 1.0,
+        "f1": 0.7407407407407407
+      },
+      {
+        "id": 17,
+        "name": "banh trang nuớng",
+        "support": 8,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571
+      },
+      {
+        "id": 18,
+        "name": "banh tét",
+        "support": 9,
+        "precision": 0.5555555555555556,
+        "recall": 0.5555555555555556,
+        "f1": 0.5555555555555556
+      },
+      {
+        "id": 19,
+        "name": "banh xèo",
+        "support": 7,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333
+      },
+      {
+        "id": 20,
+        "name": "banh đậu xanh",
+        "support": 6,
+        "precision": 0.625,
+        "recall": 0.8333333333333334,
+        "f1": 0.7142857142857143
+      },
+      {
+        "id": 21,
+        "name": "bún bò Hue",
+        "support": 9,
+        "precision": 0.75,
+        "recall": 1.0,
+        "f1": 0.8571428571428571
+      },
+      {
+        "id": 22,
+        "name": "bún chả Ha Noi",
+        "support": 7,
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1": 0.923076923076923
+      },
+      {
+        "id": 23,
+        "name": "bún thịt nuớng",
+        "support": 8,
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1": 0.75
+      },
+      {
+        "id": 24,
+        "name": "ca phê phin",
+        "support": 6,
+        "precision": 0.8571428571428571,
+        "recall": 1.0,
+        "f1": 0.923076923076923
+      },
+      {
+        "id": 25,
+        "name": "canh chua",
+        "support": 14,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333
+      },
+      {
+        "id": 26,
+        "name": "cao lầu Hoi An",
+        "support": 12,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091
+      },
+      {
+        "id": 27,
+        "name": "chao ca",
+        "support": 9,
+        "precision": 0.875,
+        "recall": 0.7777777777777778,
+        "f1": 0.823529411764706
+      },
+      {
+        "id": 28,
+        "name": "chao lòng",
+        "support": 13,
+        "precision": 0.9166666666666666,
+        "recall": 0.8461538461538461,
+        "f1": 0.8799999999999999
+      },
+      {
+        "id": 29,
+        "name": "chè buởi",
+        "support": 10,
+        "precision": 0.9090909090909091,
+        "recall": 1.0,
+        "f1": 0.9523809523809523
+      },
+      {
+        "id": 30,
+        "name": "chè Việt Nam",
+        "support": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 31,
+        "name": "chả ca La Vọng",
+        "support": 5,
+        "precision": 0.6666666666666666,
+        "recall": 0.8,
+        "f1": 0.7272727272727272
+      },
+      {
+        "id": 32,
+        "name": "chả lụa",
+        "support": 12,
+        "precision": 0.7333333333333333,
+        "recall": 0.9166666666666666,
+        "f1": 0.8148148148148148
+      },
+      {
+        "id": 33,
+        "name": "chả que Hung Yên",
+        "support": 9,
+        "precision": 0.6666666666666666,
+        "recall": 0.2222222222222222,
+        "f1": 0.3333333333333333
+      },
+      {
+        "id": 34,
+        "name": "cơm tấm Sai Gòn",
+        "support": 6,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": 35,
+        "name": "cơm âm phu Hue",
+        "support": 8,
+        "precision": 0.5714285714285714,
+        "recall": 1.0,
+        "f1": 0.7272727272727273
+      },
+      {
+        "id": 36,
+        "name": "ga nuớng",
+        "support": 7,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333
+      },
+      {
+        "id": 37,
+        "name": "giò thu",
+        "support": 4,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      },
+      {
+        "id": 38,
+        "name": "goi cuốn",
+        "support": 4,
+        "precision": 0.6,
+        "recall": 0.75,
+        "f1": 0.6666666666666665
+      },
+      {
+        "id": 39,
+        "name": "kẹo dua Ben Tre",
+        "support": 10,
+        "precision": 0.875,
+        "recall": 0.7,
+        "f1": 0.7777777777777777
+      },
+      {
+        "id": 40,
+        "name": "mam ruốc",
+        "support": 10,
+        "precision": 0.6923076923076923,
+        "recall": 0.9,
+        "f1": 0.7826086956521738
+      },
+      {
+        "id": 41,
+        "name": "mam tôm",
+        "support": 13,
+        "precision": 0.7777777777777778,
+        "recall": 0.5384615384615384,
+        "f1": 0.6363636363636364
+      },
+      {
+        "id": 42,
+        "name": "mi Quảng",
+        "support": 11,
+        "precision": 0.8333333333333334,
+        "recall": 0.9090909090909091,
+        "f1": 0.8695652173913043
+      },
+      {
+        "id": 43,
+        "name": "mut Tet",
+        "support": 11,
+        "precision": 1.0,
+        "recall": 0.6363636363636364,
+        "f1": 0.7777777777777778
+      },
+      {
+        "id": 44,
+        "name": "nem chua",
+        "support": 6,
+        "precision": 0.4444444444444444,
+        "recall": 0.6666666666666666,
+        "f1": 0.5333333333333333
+      },
+      {
+        "id": 45,
+        "name": "nem nuớng",
+        "support": 10,
+        "precision": 1.0,
+        "recall": 0.7,
+        "f1": 0.8235294117647058
+      },
+      {
+        "id": 46,
+        "name": "nuớc mam Phú Quốc",
+        "support": 7,
+        "precision": 0.7,
+        "recall": 1.0,
+        "f1": 0.8235294117647058
+      },
+      {
+        "id": 47,
+        "name": "phở Việt Nam",
+        "support": 6,
+        "precision": 0.8333333333333334,
+        "recall": 0.8333333333333334,
+        "f1": 0.8333333333333334
+      },
+      {
+        "id": 48,
+        "name": "tuơng ớt",
+        "support": 3,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 49,
+        "name": "tôm khô",
+        "support": 7,
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1": 0.923076923076923
+      },
+      {
+        "id": 50,
+        "name": "vịt quay",
+        "support": 9,
+        "precision": 1.0,
+        "recall": 0.8888888888888888,
+        "f1": 0.9411764705882353
+      },
+      {
+        "id": 51,
+        "name": "xôi gấc",
+        "support": 8,
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "f1": 0.9411764705882353
+      },
+      {
+        "id": 52,
+        "name": "ban hang rong",
+        "support": 6,
+        "precision": 0.2857142857142857,
+        "recall": 0.3333333333333333,
+        "f1": 0.30769230769230765
+      },
+      {
+        "id": 53,
+        "name": "ban tho gia tiên",
+        "support": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": 54,
+        "name": "bữa cơm gia đinh",
+        "support": 9,
+        "precision": 0.5555555555555556,
+        "recall": 0.5555555555555556,
+        "f1": 0.5555555555555556
+      },
+      {
+        "id": 55,
+        "name": "chăn trâu bò",
+        "support": 5,
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1": 0.6
+      },
+      {
+        "id": 56,
+        "name": "chăn vịt",
+        "support": 8,
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333333333333333
+      },
+      {
+        "id": 57,
+        "name": "chợ Ben Thanh",
+        "support": 10,
+        "precision": 0.8888888888888888,
+        "recall": 0.8,
+        "f1": 0.8421052631578948
+      },
+      {
+        "id": 58,
+        "name": "chợ nổi Cần Thơ",
+        "support": 12,
+        "precision": 0.6,
+        "recall": 0.5,
+        "f1": 0.5454545454545454
+      },
+      {
+        "id": 59,
+        "name": "chợ quê Việt Nam",
+        "support": 7,
+        "precision": 0.4444444444444444,
+        "recall": 0.5714285714285714,
+        "f1": 0.5
+      },
+      {
+        "id": 60,
+        "name": "chợ Việt Nam",
+        "support": 16,
+        "precision": 0.3076923076923077,
+        "recall": 0.25,
+        "f1": 0.27586206896551724
+      },
+      {
+        "id": 61,
+        "name": "chợ Đồng Xuân",
+        "support": 13,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 62,
+        "name": "coffee shop Vietnam",
+        "support": 7,
+        "precision": 0.3333333333333333,
+        "recall": 0.5714285714285714,
+        "f1": 0.4210526315789474
+      },
+      {
+        "id": 63,
+        "name": "công việc hang ngay",
+        "support": 13,
+        "precision": 1.0,
+        "recall": 0.9230769230769231,
+        "f1": 0.9600000000000001
+      },
+      {
+        "id": 64,
+        "name": "cấy lúa",
+        "support": 9,
+        "precision": 0.6,
+        "recall": 0.3333333333333333,
+        "f1": 0.42857142857142855
+      },
+      {
+        "id": 65,
+        "name": "fishing village Vietnam",
+        "support": 7,
+        "precision": 0.2,
+        "recall": 0.2857142857142857,
+        "f1": 0.23529411764705882
+      },
+      {
+        "id": 66,
+        "name": "gia đinh Việt Nam",
+        "support": 9,
+        "precision": 0.6363636363636364,
+        "recall": 0.7777777777777778,
+        "f1": 0.7000000000000001
+      },
+      {
+        "id": 67,
+        "name": "học sinh Việt Nam",
+        "support": 12,
+        "precision": 0.4444444444444444,
+        "recall": 0.3333333333333333,
+        "f1": 0.380952380952381
+      },
+      {
+        "id": 68,
+        "name": "khu phố Việt Nam",
+        "support": 12,
+        "precision": 0.4375,
+        "recall": 0.5833333333333334,
+        "f1": 0.5
+      },
+      {
+        "id": 69,
+        "name": "lang chai",
+        "support": 8,
+        "precision": 0.125,
+        "recall": 0.125,
+        "f1": 0.125
+      },
+      {
+        "id": 70,
+        "name": "lang dệt",
+        "support": 11,
+        "precision": 0.3333333333333333,
+        "recall": 0.5454545454545454,
+        "f1": 0.41379310344827586
+      },
+      {
+        "id": 71,
+        "name": "lang gốm",
+        "support": 9,
+        "precision": 0.6,
+        "recall": 0.6666666666666666,
+        "f1": 0.631578947368421
+      },
+      {
+        "id": 72,
+        "name": "lang nghe Việt Nam",
+        "support": 8,
+        "precision": 0.2857142857142857,
+        "recall": 0.25,
+        "f1": 0.26666666666666666
+      },
+      {
+        "id": 73,
+        "name": "lớp học",
+        "support": 8,
+        "precision": 0.7142857142857143,
+        "recall": 0.625,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 74,
+        "name": "nha bep Việt Nam",
+        "support": 10,
+        "precision": 1.0,
+        "recall": 0.7,
+        "f1": 0.8235294117647058
+      },
+      {
+        "id": 75,
+        "name": "nuôi ca",
+        "support": 10,
+        "precision": 0.6428571428571429,
+        "recall": 0.9,
+        "f1": 0.75
+      },
+      {
+        "id": 76,
+        "name": "nuôi tôm",
+        "support": 12,
+        "precision": 0.75,
+        "recall": 0.5,
+        "f1": 0.6
+      },
+      {
+        "id": 77,
+        "name": "nông dân Việt Nam",
+        "support": 15,
+        "precision": 0.4444444444444444,
+        "recall": 0.26666666666666666,
+        "f1": 0.33333333333333337
+      },
+      {
+        "id": 78,
+        "name": "quan ca phê via hè",
+        "support": 9,
+        "precision": 0.5,
+        "recall": 0.6666666666666666,
+        "f1": 0.5714285714285715
+      },
+      {
+        "id": 79,
+        "name": "quan ăn đuong phố",
+        "support": 14,
+        "precision": 0.7142857142857143,
+        "recall": 0.35714285714285715,
+        "f1": 0.4761904761904762
+      },
+      {
+        "id": 80,
+        "name": "rice farming Vietnam",
+        "support": 12,
+        "precision": 0.3333333333333333,
+        "recall": 0.25,
+        "f1": 0.28571428571428575
+      },
+      {
+        "id": 81,
+        "name": "sinh hoạt lang quê",
+        "support": 7,
+        "precision": 0.3333333333333333,
+        "recall": 0.2857142857142857,
+        "f1": 0.30769230769230765
+      },
+      {
+        "id": 82,
+        "name": "street food Vietnam",
+        "support": 6,
+        "precision": 0.4,
+        "recall": 0.3333333333333333,
+        "f1": 0.3636363636363636
+      },
+      {
+        "id": 83,
+        "name": "sân chơi",
+        "support": 18,
+        "precision": 0.9473684210526315,
+        "recall": 1.0,
+        "f1": 0.972972972972973
+      },
+      {
+        "id": 84,
+        "name": "Tet celebration family",
+        "support": 6,
+        "precision": 0.125,
+        "recall": 0.16666666666666666,
+        "f1": 0.14285714285714288
+      },
+      {
+        "id": 85,
+        "name": "thu hoạch lúa",
+        "support": 16,
+        "precision": 0.5909090909090909,
+        "recall": 0.8125,
+        "f1": 0.6842105263157896
+      },
+      {
+        "id": 86,
+        "name": "traditional market",
+        "support": 13,
+        "precision": 0.5454545454545454,
+        "recall": 0.46153846153846156,
+        "f1": 0.4999999999999999
+      },
+      {
+        "id": 87,
+        "name": "Vietnamese family",
+        "support": 12,
+        "precision": 0.7777777777777778,
+        "recall": 0.5833333333333334,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 88,
+        "name": "Vietnamese kitchen",
+        "support": 15,
+        "precision": 0.75,
+        "recall": 0.4,
+        "f1": 0.5217391304347827
+      },
+      {
+        "id": 89,
+        "name": "Vietnamese school",
+        "support": 14,
+        "precision": 0.5,
+        "recall": 0.6428571428571429,
+        "f1": 0.5625000000000001
+      },
+      {
+        "id": 90,
+        "name": "Vietnamese wedding",
+        "support": 8,
+        "precision": 0.4444444444444444,
+        "recall": 0.5,
+        "f1": 0.47058823529411764
+      },
+      {
+        "id": 91,
+        "name": "Việt Nam daily life",
+        "support": 13,
+        "precision": 0.2,
+        "recall": 0.07692307692307693,
+        "f1": 0.1111111111111111
+      },
+      {
+        "id": 92,
+        "name": "xe hang rong",
+        "support": 6,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      },
+      {
+        "id": 93,
+        "name": "đoi sống thanh phố",
+        "support": 13,
+        "precision": 0.42857142857142855,
+        "recall": 0.23076923076923078,
+        "f1": 0.3
+      },
+      {
+        "id": 94,
+        "name": "đập lúa",
+        "support": 12,
+        "precision": 0.9,
+        "recall": 0.75,
+        "f1": 0.8181818181818182
+      },
+      {
+        "id": 95,
+        "name": "basket boat",
+        "support": 12,
+        "precision": 0.4666666666666667,
+        "recall": 0.5833333333333334,
+        "f1": 0.5185185185185186
+      },
+      {
+        "id": 96,
+        "name": "boat Mekong delta",
+        "support": 9,
+        "precision": 0.5714285714285714,
+        "recall": 0.8888888888888888,
+        "f1": 0.6956521739130435
+      },
+      {
+        "id": 97,
+        "name": "cyclo Vietnam",
+        "support": 8,
+        "precision": 0.8,
+        "recall": 0.5,
+        "f1": 0.6153846153846154
+      },
+      {
+        "id": 98,
+        "name": "dragon boat Vietnam",
+        "support": 6,
+        "precision": 0.5555555555555556,
+        "recall": 0.8333333333333334,
+        "f1": 0.6666666666666667
+      },
+      {
+        "id": 99,
+        "name": "ghe bầu",
+        "support": 9,
+        "precision": 0.5,
+        "recall": 0.2222222222222222,
+        "f1": 0.30769230769230765
+      },
+      {
+        "id": 100,
+        "name": "grab bike",
+        "support": 8,
+        "precision": 0.5,
+        "recall": 0.625,
+        "f1": 0.5555555555555556
+      },
+      {
+        "id": 101,
+        "name": "kiệu hoa",
+        "support": 6,
+        "precision": 0.4,
+        "recall": 0.3333333333333333,
+        "f1": 0.3636363636363636
+      },
+      {
+        "id": 102,
+        "name": "motorbike Vietnam street",
+        "support": 15,
+        "precision": 0.7647058823529411,
+        "recall": 0.8666666666666667,
+        "f1": 0.8125
+      },
+      {
+        "id": 103,
+        "name": "palanquin Vietnam",
+        "support": 8,
+        "precision": 0.5,
+        "recall": 0.375,
+        "f1": 0.42857142857142855
+      },
+      {
+        "id": 104,
+        "name": "taxi Việt Nam",
+        "support": 9,
+        "precision": 0.9,
+        "recall": 1.0,
+        "f1": 0.9473684210526316
+      },
+      {
+        "id": 105,
+        "name": "thuyen kayak",
+        "support": 12,
+        "precision": 0.9166666666666666,
+        "recall": 0.9166666666666666,
+        "f1": 0.9166666666666666
+      },
+      {
+        "id": 106,
+        "name": "thuyen thúng",
+        "support": 13,
+        "precision": 0.4166666666666667,
+        "recall": 0.38461538461538464,
+        "f1": 0.4
+      },
+      {
+        "id": 107,
+        "name": "thúng chai",
+        "support": 8,
+        "precision": 0.5555555555555556,
+        "recall": 0.625,
+        "f1": 0.5882352941176471
+      },
+      {
+        "id": 108,
+        "name": "traditional boat Vietnam",
+        "support": 10,
+        "precision": 0.45454545454545453,
+        "recall": 0.5,
+        "f1": 0.47619047619047616
+      },
+      {
+        "id": 109,
+        "name": "train Vietnam",
+        "support": 5,
+        "precision": 0.6666666666666666,
+        "recall": 0.8,
+        "f1": 0.7272727272727272
+      },
+      {
+        "id": 110,
+        "name": "Vietnamese transportation",
+        "support": 10,
+        "precision": 0.3333333333333333,
+        "recall": 0.3,
+        "f1": 0.3157894736842105
+      },
+      {
+        "id": 111,
+        "name": "xe buyt Việt Nam",
+        "support": 5,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.888888888888889
+      },
+      {
+        "id": 112,
+        "name": "xe bò",
+        "support": 6,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 113,
+        "name": "xe container Vietnam",
+        "support": 4,
+        "precision": 0.6,
+        "recall": 0.75,
+        "f1": 0.6666666666666665
+      },
+      {
+        "id": 114,
+        "name": "xe kéo",
+        "support": 12,
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "f1": 0.9565217391304348
+      },
+      {
+        "id": 115,
+        "name": "xe lam",
+        "support": 6,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091
+      },
+      {
+        "id": 116,
+        "name": "xe may Việt Nam",
+        "support": 6,
+        "precision": 0.5,
+        "recall": 0.6666666666666666,
+        "f1": 0.5714285714285715
+      },
+      {
+        "id": 117,
+        "name": "xe trâu",
+        "support": 9,
+        "precision": 0.75,
+        "recall": 0.6666666666666666,
+        "f1": 0.7058823529411765
+      },
+      {
+        "id": 118,
+        "name": "xe ôm",
+        "support": 10,
+        "precision": 0.6363636363636364,
+        "recall": 0.7,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 119,
+        "name": "xe điện Việt Nam",
+        "support": 6,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 120,
+        "name": "đò nang",
+        "support": 10,
+        "precision": 0.6666666666666666,
+        "recall": 0.4,
+        "f1": 0.5
+      },
+      {
+        "id": 121,
+        "name": "biệt thự Phap",
+        "support": 7,
+        "precision": 0.7,
+        "recall": 1.0,
+        "f1": 0.8235294117647058
+      },
+      {
+        "id": 122,
+        "name": "buu điện Sai Gòn",
+        "support": 12,
+        "precision": 0.9166666666666666,
+        "recall": 0.9166666666666666,
+        "f1": 0.9166666666666666
+      },
+      {
+        "id": 123,
+        "name": "chùa Ba Đen",
+        "support": 11,
+        "precision": 0.6428571428571429,
+        "recall": 0.8181818181818182,
+        "f1": 0.7200000000000001
+      },
+      {
+        "id": 124,
+        "name": "chùa Bai Đinh",
+        "support": 8,
+        "precision": 0.5,
+        "recall": 0.625,
+        "f1": 0.5555555555555556
+      },
+      {
+        "id": 125,
+        "name": "chùa Cao Đai",
+        "support": 7,
+        "precision": 0.5555555555555556,
+        "recall": 0.7142857142857143,
+        "f1": 0.6250000000000001
+      },
+      {
+        "id": 126,
+        "name": "chùa Jade Emperor",
+        "support": 11,
+        "precision": 0.45454545454545453,
+        "recall": 0.45454545454545453,
+        "f1": 0.45454545454545453
+      },
+      {
+        "id": 127,
+        "name": "chùa Mot Cot",
+        "support": 12,
+        "precision": 0.8333333333333334,
+        "recall": 0.8333333333333334,
+        "f1": 0.8333333333333334
+      },
+      {
+        "id": 128,
+        "name": "chùa Ngọc Hoang",
+        "support": 10,
+        "precision": 0.375,
+        "recall": 0.3,
+        "f1": 0.33333333333333326
+      },
+      {
+        "id": 129,
+        "name": "chùa Tam Chúc",
+        "support": 8,
+        "precision": 0.5454545454545454,
+        "recall": 0.75,
+        "f1": 0.631578947368421
+      },
+      {
+        "id": 130,
+        "name": "chùa Trấn Quốc",
+        "support": 9,
+        "precision": 0.8571428571428571,
+        "recall": 0.6666666666666666,
+        "f1": 0.75
+      },
+      {
+        "id": 131,
+        "name": "chùa Việt Nam",
+        "support": 12,
+        "precision": 0.5,
+        "recall": 0.25,
+        "f1": 0.3333333333333333
+      },
+      {
+        "id": 132,
+        "name": "chợ Đồng Xuân",
+        "support": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 133,
+        "name": "cot co Ha Noi",
+        "support": 8,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": 134,
+        "name": "cung An Định",
+        "support": 5,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091
+      },
+      {
+        "id": 135,
+        "name": "cầu Cầu",
+        "support": 9,
+        "precision": 0.5454545454545454,
+        "recall": 0.6666666666666666,
+        "f1": 0.6
+      },
+      {
+        "id": 136,
+        "name": "cầu Long Biên",
+        "support": 13,
+        "precision": 0.8461538461538461,
+        "recall": 0.8461538461538461,
+        "f1": 0.8461538461538461
+      },
+      {
+        "id": 137,
+        "name": "cầu Nhật Bản Hoi An",
+        "support": 10,
+        "precision": 0.8333333333333334,
+        "recall": 0.5,
+        "f1": 0.625
+      },
+      {
+        "id": 138,
+        "name": "cầu Thê Húc",
+        "support": 5,
+        "precision": 0.42857142857142855,
+        "recall": 0.6,
+        "f1": 0.5
+      },
+      {
+        "id": 139,
+        "name": "cổng thanh Ha Noi",
+        "support": 12,
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1": 0.75
+      },
+      {
+        "id": 140,
+        "name": "dinh Đoc Lập",
+        "support": 11,
+        "precision": 0.8333333333333334,
+        "recall": 0.9090909090909091,
+        "f1": 0.8695652173913043
+      },
+      {
+        "id": 141,
+        "name": "hoang thanh Thăng Long",
+        "support": 15,
+        "precision": 0.75,
+        "recall": 0.8,
+        "f1": 0.7741935483870969
+      },
+      {
+        "id": 142,
+        "name": "kien trúc Gothic",
+        "support": 8,
+        "precision": 0.8333333333333334,
+        "recall": 0.625,
+        "f1": 0.7142857142857143
+      },
+      {
+        "id": 143,
+        "name": "kien trúc Hue",
+        "support": 8,
+        "precision": 0.3333333333333333,
+        "recall": 0.375,
+        "f1": 0.35294117647058826
+      },
+      {
+        "id": 144,
+        "name": "kinh thanh Hue",
+        "support": 10,
+        "precision": 0.6666666666666666,
+        "recall": 0.6,
+        "f1": 0.631578947368421
+      },
+      {
+        "id": 145,
+        "name": "lăng Hồ Chi Minh",
+        "support": 10,
+        "precision": 0.5,
+        "recall": 0.8,
+        "f1": 0.6153846153846154
+      },
+      {
+        "id": 146,
+        "name": "lăng Khải Định",
+        "support": 5,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6666666666666665
+      },
+      {
+        "id": 147,
+        "name": "lăng Minh Mạng",
+        "support": 7,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333
+      },
+      {
+        "id": 148,
+        "name": "lăng Tu Đuc",
+        "support": 12,
+        "precision": 0.8333333333333334,
+        "recall": 0.8333333333333334,
+        "f1": 0.8333333333333334
+      },
+      {
+        "id": 149,
+        "name": "nha Bac Hồ",
+        "support": 4,
+        "precision": 0.2222222222222222,
+        "recall": 0.5,
+        "f1": 0.30769230769230765
+      },
+      {
+        "id": 150,
+        "name": "nha cổ Hoi An",
+        "support": 10,
+        "precision": 0.4166666666666667,
+        "recall": 0.5,
+        "f1": 0.45454545454545453
+      },
+      {
+        "id": 151,
+        "name": "nha dai Ê Đê",
+        "support": 9,
+        "precision": 0.8,
+        "recall": 0.4444444444444444,
+        "f1": 0.5714285714285714
+      },
+      {
+        "id": 152,
+        "name": "nha hat Lớn Ha Noi",
+        "support": 7,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333
+      },
+      {
+        "id": 153,
+        "name": "nha rồng HCMC",
+        "support": 5,
+        "precision": 0.5714285714285714,
+        "recall": 0.8,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 154,
+        "name": "nha san HMông",
+        "support": 5,
+        "precision": 0.5,
+        "recall": 0.4,
+        "f1": 0.4444444444444445
+      },
+      {
+        "id": 155,
+        "name": "nha san Tây Bac",
+        "support": 9,
+        "precision": 0.6,
+        "recall": 0.6666666666666666,
+        "f1": 0.631578947368421
+      },
+      {
+        "id": 156,
+        "name": "nha tho thanh thất",
+        "support": 9,
+        "precision": 0.375,
+        "recall": 0.3333333333333333,
+        "f1": 0.35294117647058826
+      },
+      {
+        "id": 157,
+        "name": "nha tho Đuc Ba",
+        "support": 9,
+        "precision": 0.6,
+        "recall": 0.6666666666666666,
+        "f1": 0.631578947368421
+      },
+      {
+        "id": 158,
+        "name": "nha truyen thống mien Tây",
+        "support": 11,
+        "precision": 0.5,
+        "recall": 0.5454545454545454,
+        "f1": 0.5217391304347826
+      },
+      {
+        "id": 159,
+        "name": "nha vuon Hue",
+        "support": 4,
+        "precision": 0.4444444444444444,
+        "recall": 1.0,
+        "f1": 0.6153846153846153
+      },
+      {
+        "id": 160,
+        "name": "phu Chu tịch",
+        "support": 11,
+        "precision": 1.0,
+        "recall": 0.5454545454545454,
+        "f1": 0.7058823529411764
+      },
+      {
+        "id": 161,
+        "name": "phố cổ Ha Noi",
+        "support": 10,
+        "precision": 0.3333333333333333,
+        "recall": 0.4,
+        "f1": 0.3636363636363636
+      },
+      {
+        "id": 162,
+        "name": "quảng truong Ba Đinh",
+        "support": 12,
+        "precision": 0.5555555555555556,
+        "recall": 0.4166666666666667,
+        "f1": 0.4761904761904762
+      },
+      {
+        "id": 163,
+        "name": "ruong bậc thang kien trúc",
+        "support": 7,
+        "precision": 0.42857142857142855,
+        "recall": 0.42857142857142855,
+        "f1": 0.42857142857142855
+      },
+      {
+        "id": 164,
+        "name": "thap Rùa",
+        "support": 5,
+        "precision": 0.42857142857142855,
+        "recall": 0.6,
+        "f1": 0.5
+      },
+      {
+        "id": 165,
+        "name": "Văn Mieu Quốc Tử Giam",
+        "support": 8,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.888888888888889
+      },
+      {
+        "id": 166,
+        "name": "đen Bạch Ma",
+        "support": 8,
+        "precision": 0.42857142857142855,
+        "recall": 0.375,
+        "f1": 0.39999999999999997
+      },
+      {
+        "id": 167,
+        "name": "đen Hùng",
+        "support": 13,
+        "precision": 0.75,
+        "recall": 0.6923076923076923,
+        "f1": 0.7199999999999999
+      },
+      {
+        "id": 168,
+        "name": "đen Ngọc Sơn",
+        "support": 10,
+        "precision": 0.5714285714285714,
+        "recall": 0.4,
+        "f1": 0.47058823529411764
+      },
+      {
+        "id": 169,
+        "name": "đinh Bảng",
+        "support": 4,
+        "precision": 0.4,
+        "recall": 1.0,
+        "f1": 0.5714285714285715
+      },
+      {
+        "id": 170,
+        "name": "đinh lang Việt Nam",
+        "support": 6,
+        "precision": 0.375,
+        "recall": 0.5,
+        "f1": 0.42857142857142855
+      },
+      {
+        "id": 171,
+        "name": "đinh Đen Lu",
+        "support": 12,
+        "precision": 0.625,
+        "recall": 0.4166666666666667,
+        "f1": 0.5
+      },
+      {
+        "id": 172,
+        "name": "Buffalo fighting festival",
+        "support": 15,
+        "precision": 0.42857142857142855,
+        "recall": 0.2,
+        "f1": 0.27272727272727276
+      },
+      {
+        "id": 173,
+        "name": "festival Hue",
+        "support": 7,
+        "precision": 0.75,
+        "recall": 0.8571428571428571,
+        "f1": 0.7999999999999999
+      },
+      {
+        "id": 174,
+        "name": "Gióng festival",
+        "support": 3,
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "f1": 0.4
+      },
+      {
+        "id": 175,
+        "name": "Kate festival",
+        "support": 4,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      },
+      {
+        "id": 176,
+        "name": "le 20 11",
+        "support": 7,
+        "precision": 0.45454545454545453,
+        "recall": 0.7142857142857143,
+        "f1": 0.5555555555555556
+      },
+      {
+        "id": 177,
+        "name": "le 8 3",
+        "support": 6,
+        "precision": 0.7142857142857143,
+        "recall": 0.8333333333333334,
+        "f1": 0.7692307692307692
+      },
+      {
+        "id": 178,
+        "name": "le gio tổ Hùng Vuơng",
+        "support": 6,
+        "precision": 0.625,
+        "recall": 0.8333333333333334,
+        "f1": 0.7142857142857143
+      },
+      {
+        "id": 179,
+        "name": "le hoi banh chung",
+        "support": 4,
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8
+      },
+      {
+        "id": 180,
+        "name": "le hoi Bunpchum",
+        "support": 8,
+        "precision": 0.3333333333333333,
+        "recall": 0.25,
+        "f1": 0.28571428571428575
+      },
+      {
+        "id": 181,
+        "name": "le hoi café",
+        "support": 5,
+        "precision": 0.5714285714285714,
+        "recall": 0.8,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 182,
+        "name": "le hoi Chaul Chnam Thmey",
+        "support": 5,
+        "precision": 0.2857142857142857,
+        "recall": 0.4,
+        "f1": 0.3333333333333333
+      },
+      {
+        "id": 183,
+        "name": "le hoi chùa Huơng",
+        "support": 11,
+        "precision": 0.7692307692307693,
+        "recall": 0.9090909090909091,
+        "f1": 0.8333333333333333
+      },
+      {
+        "id": 184,
+        "name": "le hoi chọi trâu",
+        "support": 11,
+        "precision": 0.3076923076923077,
+        "recall": 0.36363636363636365,
+        "f1": 0.33333333333333337
+      },
+      {
+        "id": 185,
+        "name": "le hoi cúng ơn",
+        "support": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 186,
+        "name": "le hoi cầu ngu",
+        "support": 11,
+        "precision": 0.8,
+        "recall": 0.7272727272727273,
+        "f1": 0.761904761904762
+      },
+      {
+        "id": 187,
+        "name": "le hoi Dôn Ta",
+        "support": 7,
+        "precision": 0.5555555555555556,
+        "recall": 0.7142857142857143,
+        "f1": 0.6250000000000001
+      },
+      {
+        "id": 188,
+        "name": "le hoi Ghe Ngo",
+        "support": 9,
+        "precision": 0.2727272727272727,
+        "recall": 0.3333333333333333,
+        "f1": 0.3
+      },
+      {
+        "id": 189,
+        "name": "le hoi hai lúa",
+        "support": 11,
+        "precision": 0.8,
+        "recall": 0.36363636363636365,
+        "f1": 0.5000000000000001
+      },
+      {
+        "id": 190,
+        "name": "le hoi harvest",
+        "support": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 191,
+        "name": "le hoi hoa anh đao",
+        "support": 7,
+        "precision": 0.7,
+        "recall": 1.0,
+        "f1": 0.8235294117647058
+      },
+      {
+        "id": 192,
+        "name": "le hoi hoa ban",
+        "support": 10,
+        "precision": 0.7,
+        "recall": 0.7,
+        "f1": 0.7
+      },
+      {
+        "id": 193,
+        "name": "le hoi lang",
+        "support": 6,
+        "precision": 0.2727272727272727,
+        "recall": 0.5,
+        "f1": 0.3529411764705882
+      },
+      {
+        "id": 194,
+        "name": "le hoi múa lân",
+        "support": 5,
+        "precision": 0.23076923076923078,
+        "recall": 0.6,
+        "f1": 0.33333333333333337
+      },
+      {
+        "id": 195,
+        "name": "le hoi Nang Hai",
+        "support": 11,
+        "precision": 0.7142857142857143,
+        "recall": 0.9090909090909091,
+        "f1": 0.8
+      },
+      {
+        "id": 196,
+        "name": "le hoi nuớc",
+        "support": 7,
+        "precision": 0.4444444444444444,
+        "recall": 0.5714285714285714,
+        "f1": 0.5
+      },
+      {
+        "id": 197,
+        "name": "le hoi ném còn",
+        "support": 3,
+        "precision": 0.1111111111111111,
+        "recall": 0.3333333333333333,
+        "f1": 0.16666666666666666
+      },
+      {
+        "id": 198,
+        "name": "le hoi phao hoa",
+        "support": 8,
+        "precision": 0.8888888888888888,
+        "recall": 1.0,
+        "f1": 0.9411764705882353
+      },
+      {
+        "id": 199,
+        "name": "le hoi Roóng Poọc",
+        "support": 13,
+        "precision": 0.5714285714285714,
+        "recall": 0.6153846153846154,
+        "f1": 0.5925925925925927
+      },
+      {
+        "id": 200,
+        "name": "le hoi Sene Dolta",
+        "support": 8,
+        "precision": 0.5,
+        "recall": 0.375,
+        "f1": 0.42857142857142855
+      },
+      {
+        "id": 201,
+        "name": "le hoi tinh yêu",
+        "support": 7,
+        "precision": 0.8,
+        "recall": 0.5714285714285714,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 202,
+        "name": "le hoi Óc Om Bóc",
+        "support": 5,
+        "precision": 0.16666666666666666,
+        "recall": 0.4,
+        "f1": 0.23529411764705882
+      },
+      {
+        "id": 203,
+        "name": "le hoi đen Hùng",
+        "support": 9,
+        "precision": 0.6,
+        "recall": 0.3333333333333333,
+        "f1": 0.42857142857142855
+      },
+      {
+        "id": 204,
+        "name": "le hoi đua thuyen",
+        "support": 9,
+        "precision": 0.375,
+        "recall": 0.3333333333333333,
+        "f1": 0.35294117647058826
+      },
+      {
+        "id": 205,
+        "name": "le Quốc khanh",
+        "support": 6,
+        "precision": 0.5555555555555556,
+        "recall": 0.8333333333333334,
+        "f1": 0.6666666666666667
+      },
+      {
+        "id": 206,
+        "name": "ma lai festival",
+        "support": 10,
+        "precision": 0.5555555555555556,
+        "recall": 0.5,
+        "f1": 0.5263157894736842
+      },
+      {
+        "id": 207,
+        "name": "ram thang Bảy",
+        "support": 5,
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001
+      },
+      {
+        "id": 208,
+        "name": "ram thang Giêng",
+        "support": 12,
+        "precision": 0.6153846153846154,
+        "recall": 0.6666666666666666,
+        "f1": 0.64
+      },
+      {
+        "id": 209,
+        "name": "tet Han thực",
+        "support": 7,
+        "precision": 0.75,
+        "recall": 0.8571428571428571,
+        "f1": 0.7999999999999999
+      },
+      {
+        "id": 210,
+        "name": "Tet Nguyên Đan Việt Nam",
+        "support": 10,
+        "precision": 0.3333333333333333,
+        "recall": 0.2,
+        "f1": 0.25
+      },
+      {
+        "id": 211,
+        "name": "tet Trung thu",
+        "support": 3,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 212,
+        "name": "tet Đoan ngọ",
+        "support": 13,
+        "precision": 0.6923076923076923,
+        "recall": 0.6923076923076923,
+        "f1": 0.6923076923076923
+      },
+      {
+        "id": 213,
+        "name": "Trung thu Việt Nam",
+        "support": 13,
+        "precision": 0.4444444444444444,
+        "recall": 0.3076923076923077,
+        "f1": 0.3636363636363637
+      },
+      {
+        "id": 214,
+        "name": "Valentine Việt Nam",
+        "support": 10,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 215,
+        "name": "Vu Lan festival",
+        "support": 6,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8
+      },
+      {
+        "id": 216,
+        "name": "đam cuới Việt Nam",
+        "support": 9,
+        "precision": 0.5454545454545454,
+        "recall": 0.6666666666666666,
+        "f1": 0.6
+      },
+      {
+        "id": 217,
+        "name": "bamboo flute Vietnam",
+        "support": 7,
+        "precision": 0.5714285714285714,
+        "recall": 0.5714285714285714,
+        "f1": 0.5714285714285714
+      },
+      {
+        "id": 218,
+        "name": "chiêng đồng",
+        "support": 7,
+        "precision": 0.6666666666666666,
+        "recall": 0.8571428571428571,
+        "f1": 0.75
+      },
+      {
+        "id": 219,
+        "name": "chuông chùa",
+        "support": 4,
+        "precision": 0.75,
+        "recall": 0.75,
+        "f1": 0.75
+      },
+      {
+        "id": 220,
+        "name": "cồng chiêng",
+        "support": 7,
+        "precision": 0.625,
+        "recall": 0.7142857142857143,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 221,
+        "name": "dan co",
+        "support": 4,
+        "precision": 0.3333333333333333,
+        "recall": 0.5,
+        "f1": 0.4
+      },
+      {
+        "id": 222,
+        "name": "ken bau Vietnam",
+        "support": 8,
+        "precision": 0.2,
+        "recall": 0.125,
+        "f1": 0.15384615384615385
+      },
+      {
+        "id": 223,
+        "name": "kèn bầu",
+        "support": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 224,
+        "name": "kèn la",
+        "support": 10,
+        "precision": 0.5555555555555556,
+        "recall": 0.5,
+        "f1": 0.5263157894736842
+      },
+      {
+        "id": 225,
+        "name": "moon lute",
+        "support": 4,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      },
+      {
+        "id": 226,
+        "name": "musical Vietnam",
+        "support": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 227,
+        "name": "mõ go",
+        "support": 2,
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8
+      },
+      {
+        "id": 228,
+        "name": "sao kèn",
+        "support": 3,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 229,
+        "name": "sao mọi",
+        "support": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 230,
+        "name": "sao pi",
+        "support": 7,
+        "precision": 0.5,
+        "recall": 0.42857142857142855,
+        "f1": 0.4615384615384615
+      },
+      {
+        "id": 231,
+        "name": "sao trúc",
+        "support": 6,
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "f1": 0.4
+      },
+      {
+        "id": 232,
+        "name": "sao đieu",
+        "support": 4,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      },
+      {
+        "id": 233,
+        "name": "trống chầu",
+        "support": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 234,
+        "name": "trống com",
+        "support": 4,
+        "precision": 0.125,
+        "recall": 0.25,
+        "f1": 0.16666666666666666
+      },
+      {
+        "id": 235,
+        "name": "trống cơm",
+        "support": 10,
+        "precision": 0.25,
+        "recall": 0.2,
+        "f1": 0.22222222222222224
+      },
+      {
+        "id": 236,
+        "name": "trống Việt Nam",
+        "support": 10,
+        "precision": 0.625,
+        "recall": 0.5,
+        "f1": 0.5555555555555556
+      },
+      {
+        "id": 237,
+        "name": "trống đồng",
+        "support": 5,
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1": 0.6
+      },
+      {
+        "id": 238,
+        "name": "Vietnamese zither",
+        "support": 3,
+        "precision": 0.2857142857142857,
+        "recall": 0.6666666666666666,
+        "f1": 0.4
+      },
+      {
+        "id": 239,
+        "name": "đan bầu Việt Nam",
+        "support": 10,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 240,
+        "name": "đan bầu đoc huyen",
+        "support": 11,
+        "precision": 0.38461538461538464,
+        "recall": 0.45454545454545453,
+        "f1": 0.41666666666666663
+      },
+      {
+        "id": 241,
+        "name": "đan ghi ta Việt Nam",
+        "support": 5,
+        "precision": 0.7142857142857143,
+        "recall": 1.0,
+        "f1": 0.8333333333333333
+      },
+      {
+        "id": 243,
+        "name": "đan nguyệt",
+        "support": 7,
+        "precision": 0.42857142857142855,
+        "recall": 0.42857142857142855,
+        "f1": 0.42857142857142855
+      },
+      {
+        "id": 244,
+        "name": "đan nhị",
+        "support": 6,
+        "precision": 0.7142857142857143,
+        "recall": 0.8333333333333334,
+        "f1": 0.7692307692307692
+      },
+      {
+        "id": 245,
+        "name": "đan sen",
+        "support": 8,
+        "precision": 0.7142857142857143,
+        "recall": 0.625,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 247,
+        "name": "đan tam thập lục",
+        "support": 6,
+        "precision": 0.2727272727272727,
+        "recall": 0.5,
+        "f1": 0.3529411764705882
+      },
+      {
+        "id": 248,
+        "name": "đan thập lục",
+        "support": 7,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 249,
+        "name": "đan tranh",
+        "support": 6,
+        "precision": 0.5714285714285714,
+        "recall": 0.6666666666666666,
+        "f1": 0.6153846153846153
+      },
+      {
+        "id": 250,
+        "name": "đan TRung",
+        "support": 1,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 251,
+        "name": "đan ty ba",
+        "support": 9,
+        "precision": 0.875,
+        "recall": 0.7777777777777778,
+        "f1": 0.823529411764706
+      },
+      {
+        "id": 252,
+        "name": "đan đay Vietnamese",
+        "support": 7,
+        "precision": 1.0,
+        "recall": 0.14285714285714285,
+        "f1": 0.25
+      },
+      {
+        "id": 253,
+        "name": "Ba Be lake",
+        "support": 10,
+        "precision": 0.7692307692307693,
+        "recall": 1.0,
+        "f1": 0.8695652173913044
+      },
+      {
+        "id": 254,
+        "name": "biển Hạ Long",
+        "support": 10,
+        "precision": 0.46153846153846156,
+        "recall": 0.6,
+        "f1": 0.5217391304347826
+      },
+      {
+        "id": 255,
+        "name": "biển Nha Trang",
+        "support": 12,
+        "precision": 0.3888888888888889,
+        "recall": 0.5833333333333334,
+        "f1": 0.4666666666666666
+      },
+      {
+        "id": 256,
+        "name": "biển Quy Nhon",
+        "support": 13,
+        "precision": 0.6363636363636364,
+        "recall": 0.5384615384615384,
+        "f1": 0.5833333333333334
+      },
+      {
+        "id": 257,
+        "name": "biển Sầm Sơn",
+        "support": 11,
+        "precision": 0.75,
+        "recall": 0.8181818181818182,
+        "f1": 0.7826086956521738
+      },
+      {
+        "id": 258,
+        "name": "biển Vung Tau",
+        "support": 10,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      },
+      {
+        "id": 259,
+        "name": "biển Đa Nẵng",
+        "support": 9,
+        "precision": 0.6666666666666666,
+        "recall": 0.4444444444444444,
+        "f1": 0.5333333333333333
+      },
+      {
+        "id": 260,
+        "name": "cao nguyên Đồng Văn",
+        "support": 4,
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444444444444445
+      },
+      {
+        "id": 261,
+        "name": "Cần Thơ floating market",
+        "support": 7,
+        "precision": 0.14285714285714285,
+        "recall": 0.14285714285714285,
+        "f1": 0.14285714285714285
+      },
+      {
+        "id": 262,
+        "name": "cồn Thoi Son",
+        "support": 13,
+        "precision": 0.6363636363636364,
+        "recall": 0.5384615384615384,
+        "f1": 0.5833333333333334
+      },
+      {
+        "id": 263,
+        "name": "delta sông Mekong",
+        "support": 12,
+        "precision": 0.2,
+        "recall": 0.16666666666666666,
+        "f1": 0.1818181818181818
+      },
+      {
+        "id": 264,
+        "name": "Hoi An ancient town",
+        "support": 13,
+        "precision": 0.5384615384615384,
+        "recall": 0.5384615384615384,
+        "f1": 0.5384615384615384
+      },
+      {
+        "id": 265,
+        "name": "Hạ Long Bay caves",
+        "support": 13,
+        "precision": 0.6666666666666666,
+        "recall": 0.9230769230769231,
+        "f1": 0.7741935483870968
+      },
+      {
+        "id": 266,
+        "name": "Hồ Guơm",
+        "support": 13,
+        "precision": 0.6,
+        "recall": 0.46153846153846156,
+        "f1": 0.5217391304347826
+      },
+      {
+        "id": 267,
+        "name": "Hồ Tây Ha Noi",
+        "support": 4,
+        "precision": 0.6666666666666666,
+        "recall": 1.0,
+        "f1": 0.8
+      },
+      {
+        "id": 268,
+        "name": "mountain Vietnam",
+        "support": 9,
+        "precision": 0.46153846153846156,
+        "recall": 0.6666666666666666,
+        "f1": 0.5454545454545455
+      },
+      {
+        "id": 269,
+        "name": "Mui Né sand dunes",
+        "support": 12,
+        "precision": 0.5555555555555556,
+        "recall": 0.4166666666666667,
+        "f1": 0.4761904761904762
+      },
+      {
+        "id": 270,
+        "name": "Muong Hoa valley",
+        "support": 10,
+        "precision": 0.5555555555555556,
+        "recall": 0.5,
+        "f1": 0.5263157894736842
+      },
+      {
+        "id": 271,
+        "name": "Ninh Binh landscape",
+        "support": 3,
+        "precision": 0.25,
+        "recall": 0.3333333333333333,
+        "f1": 0.28571428571428575
+      },
+      {
+        "id": 272,
+        "name": "núi Phan Xi Păng",
+        "support": 7,
+        "precision": 0.8,
+        "recall": 0.5714285714285714,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 273,
+        "name": "Phong Nha cave",
+        "support": 10,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8000000000000002
+      },
+      {
+        "id": 274,
+        "name": "rice field Vietnam",
+        "support": 9,
+        "precision": 0.1875,
+        "recall": 0.3333333333333333,
+        "f1": 0.24000000000000005
+      },
+      {
+        "id": 275,
+        "name": "rung ngập mặn Cần Gio",
+        "support": 5,
+        "precision": 0.5714285714285714,
+        "recall": 0.8,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 276,
+        "name": "rung Tram Chim",
+        "support": 7,
+        "precision": 0.4,
+        "recall": 0.5714285714285714,
+        "f1": 0.47058823529411764
+      },
+      {
+        "id": 277,
+        "name": "ruong bậc thang Sapa",
+        "support": 7,
+        "precision": 0.14285714285714285,
+        "recall": 0.14285714285714285,
+        "f1": 0.14285714285714285
+      },
+      {
+        "id": 278,
+        "name": "sunrise Vietnam",
+        "support": 15,
+        "precision": 0.6,
+        "recall": 0.4,
+        "f1": 0.48
+      },
+      {
+        "id": 279,
+        "name": "sunset Vietnam",
+        "support": 5,
+        "precision": 0.16666666666666666,
+        "recall": 0.4,
+        "f1": 0.23529411764705882
+      },
+      {
+        "id": 280,
+        "name": "sông Huơng",
+        "support": 3,
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1": 0.3333333333333333
+      },
+      {
+        "id": 281,
+        "name": "sông Hồng",
+        "support": 13,
+        "precision": 0.7,
+        "recall": 0.5384615384615384,
+        "f1": 0.608695652173913
+      },
+      {
+        "id": 282,
+        "name": "sông Mekong",
+        "support": 11,
+        "precision": 0.5714285714285714,
+        "recall": 0.36363636363636365,
+        "f1": 0.4444444444444444
+      },
+      {
+        "id": 283,
+        "name": "sông Thu Bồn",
+        "support": 11,
+        "precision": 0.6,
+        "recall": 0.2727272727272727,
+        "f1": 0.37499999999999994
+      },
+      {
+        "id": 284,
+        "name": "Tam Cốc",
+        "support": 10,
+        "precision": 0.7142857142857143,
+        "recall": 0.5,
+        "f1": 0.588235294117647
+      },
+      {
+        "id": 285,
+        "name": "thac Ban Giốc",
+        "support": 9,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": 286,
+        "name": "thac Elephant",
+        "support": 12,
+        "precision": 0.9166666666666666,
+        "recall": 0.9166666666666666,
+        "f1": 0.9166666666666666
+      },
+      {
+        "id": 287,
+        "name": "thac Pongour",
+        "support": 11,
+        "precision": 0.9166666666666666,
+        "recall": 1.0,
+        "f1": 0.9565217391304348
+      },
+      {
+        "id": 288,
+        "name": "thac Sekumpul",
+        "support": 8,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571
+      },
+      {
+        "id": 289,
+        "name": "vuon quốc gia Cúc Phuơng",
+        "support": 9,
+        "precision": 0.6363636363636364,
+        "recall": 0.7777777777777778,
+        "f1": 0.7000000000000001
+      },
+      {
+        "id": 290,
+        "name": "vuon quốc gia U Minh",
+        "support": 12,
+        "precision": 0.9,
+        "recall": 0.75,
+        "f1": 0.8181818181818182
+      },
+      {
+        "id": 291,
+        "name": "vuon quốc gia Yok Đôn",
+        "support": 14,
+        "precision": 1.0,
+        "recall": 0.6428571428571429,
+        "f1": 0.782608695652174
+      },
+      {
+        "id": 292,
+        "name": "vịnh Hạ Long",
+        "support": 13,
+        "precision": 0.5833333333333334,
+        "recall": 0.5384615384615384,
+        "f1": 0.5599999999999999
+      },
+      {
+        "id": 293,
+        "name": "Đa Lạt hills",
+        "support": 13,
+        "precision": 0.6923076923076923,
+        "recall": 0.6923076923076923,
+        "f1": 0.6923076923076923
+      },
+      {
+        "id": 294,
+        "name": "đảo Cat Ba",
+        "support": 12,
+        "precision": 0.6363636363636364,
+        "recall": 0.5833333333333334,
+        "f1": 0.6086956521739131
+      },
+      {
+        "id": 295,
+        "name": "đảo Phú Quốc",
+        "support": 6,
+        "precision": 0.4,
+        "recall": 0.3333333333333333,
+        "f1": 0.3636363636363636
+      },
+      {
+        "id": 296,
+        "name": "đồi cat Mui Né",
+        "support": 8,
+        "precision": 0.36363636363636365,
+        "recall": 0.5,
+        "f1": 0.4210526315789474
+      },
+      {
+        "id": 297,
+        "name": "đồi chè Moc Châu",
+        "support": 11,
+        "precision": 1.0,
+        "recall": 0.9090909090909091,
+        "f1": 0.9523809523809523
+      },
+      {
+        "id": 298,
+        "name": "ban no",
+        "support": 8,
+        "precision": 0.6666666666666666,
+        "recall": 0.75,
+        "f1": 0.7058823529411765
+      },
+      {
+        "id": 299,
+        "name": "boxing Vietnam",
+        "support": 12,
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "f1": 0.4
+      },
+      {
+        "id": 300,
+        "name": "bóng ban Việt Nam",
+        "support": 9,
+        "precision": 0.8181818181818182,
+        "recall": 1.0,
+        "f1": 0.9
+      },
+      {
+        "id": 301,
+        "name": "bóng chuyen bai biển Việt Nam",
+        "support": 7,
+        "precision": 1.0,
+        "recall": 0.8571428571428571,
+        "f1": 0.923076923076923
+      },
+      {
+        "id": 302,
+        "name": "bóng rổ đuong phố Việt Nam",
+        "support": 11,
+        "precision": 0.7692307692307693,
+        "recall": 0.9090909090909091,
+        "f1": 0.8333333333333333
+      },
+      {
+        "id": 303,
+        "name": "bóng đa phong trao Việt Nam",
+        "support": 8,
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333333333333333
+      },
+      {
+        "id": 304,
+        "name": "bơi loi Việt Nam",
+        "support": 12,
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "f1": 0.9565217391304348
+      },
+      {
+        "id": 305,
+        "name": "co tuớng Việt Nam",
+        "support": 11,
+        "precision": 0.5714285714285714,
+        "recall": 0.7272727272727273,
+        "f1": 0.64
+      },
+      {
+        "id": 306,
+        "name": "côn nhị khúc",
+        "support": 12,
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "f1": 0.9565217391304348
+      },
+      {
+        "id": 307,
+        "name": "cầu lông Việt Nam",
+        "support": 10,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": 308,
+        "name": "cầu mây Việt Nam",
+        "support": 9,
+        "precision": 0.7272727272727273,
+        "recall": 0.8888888888888888,
+        "f1": 0.7999999999999999
+      },
+      {
+        "id": 309,
+        "name": "cử tạ Việt Nam",
+        "support": 8,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": 310,
+        "name": "diving Vietnam",
+        "support": 4,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": 311,
+        "name": "gymnastics Vietnam",
+        "support": 5,
+        "precision": 0.7142857142857143,
+        "recall": 1.0,
+        "f1": 0.8333333333333333
+      },
+      {
+        "id": 312,
+        "name": "judo Việt Nam",
+        "support": 6,
+        "precision": 0.7142857142857143,
+        "recall": 0.8333333333333334,
+        "f1": 0.7692307692307692
+      },
+      {
+        "id": 313,
+        "name": "karatedo Việt Nam",
+        "support": 7,
+        "precision": 0.625,
+        "recall": 0.7142857142857143,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 314,
+        "name": "kickboxing Vietnam",
+        "support": 5,
+        "precision": 0.3333333333333333,
+        "recall": 0.4,
+        "f1": 0.3636363636363636
+      },
+      {
+        "id": 315,
+        "name": "kim khi",
+        "support": 7,
+        "precision": 0.875,
+        "recall": 1.0,
+        "f1": 0.9333333333333333
+      },
+      {
+        "id": 316,
+        "name": "lân su rồng thi đấu",
+        "support": 7,
+        "precision": 0.5714285714285714,
+        "recall": 0.5714285714285714,
+        "f1": 0.5714285714285714
+      },
+      {
+        "id": 317,
+        "name": "marathon Vietnam",
+        "support": 13,
+        "precision": 0.9285714285714286,
+        "recall": 1.0,
+        "f1": 0.962962962962963
+      },
+      {
+        "id": 318,
+        "name": "MMA Vietnam",
+        "support": 6,
+        "precision": 0.625,
+        "recall": 0.8333333333333334,
+        "f1": 0.7142857142857143
+      },
+      {
+        "id": 319,
+        "name": "muay Việt Nam",
+        "support": 10,
+        "precision": 0.3333333333333333,
+        "recall": 0.3,
+        "f1": 0.3157894736842105
+      },
+      {
+        "id": 320,
+        "name": "quyen anh Việt Nam",
+        "support": 12,
+        "precision": 0.5,
+        "recall": 0.6666666666666666,
+        "f1": 0.5714285714285715
+      },
+      {
+        "id": 321,
+        "name": "taekwondo Việt Nam",
+        "support": 15,
+        "precision": 0.9166666666666666,
+        "recall": 0.7333333333333333,
+        "f1": 0.8148148148148148
+      },
+      {
+        "id": 322,
+        "name": "tennis Việt Nam",
+        "support": 11,
+        "precision": 0.9166666666666666,
+        "recall": 1.0,
+        "f1": 0.9565217391304348
+      },
+      {
+        "id": 323,
+        "name": "thai cực quyen Việt Nam",
+        "support": 10,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.888888888888889
+      },
+      {
+        "id": 324,
+        "name": "vovinam biểu dien",
+        "support": 8,
+        "precision": 0.7272727272727273,
+        "recall": 1.0,
+        "f1": 0.8421052631578948
+      },
+      {
+        "id": 325,
+        "name": "võ Binh Định",
+        "support": 9,
+        "precision": 0.5,
+        "recall": 0.3333333333333333,
+        "f1": 0.4
+      },
+      {
+        "id": 326,
+        "name": "võ cổ truyen Việt Nam",
+        "support": 8,
+        "precision": 0.4444444444444444,
+        "recall": 0.5,
+        "f1": 0.47058823529411764
+      },
+      {
+        "id": 327,
+        "name": "võ Tây Sơn",
+        "support": 11,
+        "precision": 0.4,
+        "recall": 0.36363636363636365,
+        "f1": 0.380952380952381
+      },
+      {
+        "id": 328,
+        "name": "vật cổ truyen Việt Nam",
+        "support": 14,
+        "precision": 0.4166666666666667,
+        "recall": 0.35714285714285715,
+        "f1": 0.3846153846153846
+      },
+      {
+        "id": 329,
+        "name": "wrestling Vietnam",
+        "support": 11,
+        "precision": 0.6,
+        "recall": 0.5454545454545454,
+        "f1": 0.5714285714285713
+      },
+      {
+        "id": 330,
+        "name": "đanh gậy truyen thống",
+        "support": 9,
+        "precision": 0.8888888888888888,
+        "recall": 0.8888888888888888,
+        "f1": 0.8888888888888888
+      },
+      {
+        "id": 331,
+        "name": "đien kinh SEA Games Việt Nam",
+        "support": 6,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091
+      },
+      {
+        "id": 332,
+        "name": "đua bò Bảy Núi",
+        "support": 9,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": 333,
+        "name": "đua ghe ngo",
+        "support": 9,
+        "precision": 0.42857142857142855,
+        "recall": 0.3333333333333333,
+        "f1": 0.375
+      },
+      {
+        "id": 334,
+        "name": "đua thuyen kayak Hạ Long",
+        "support": 11,
+        "precision": 0.625,
+        "recall": 0.45454545454545453,
+        "f1": 0.5263157894736842
+      },
+      {
+        "id": 335,
+        "name": "đua thuyen rồng Việt Nam",
+        "support": 10,
+        "precision": 0.5,
+        "recall": 0.6,
+        "f1": 0.5454545454545454
+      },
+      {
+        "id": 336,
+        "name": "đua xe đạp",
+        "support": 9,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": 337,
+        "name": "đẩy gậy",
+        "support": 6,
+        "precision": 0.7142857142857143,
+        "recall": 0.8333333333333334,
+        "f1": 0.7692307692307692
+      },
+      {
+        "id": 338,
+        "name": "bronze casting",
+        "support": 11,
+        "precision": 0.8181818181818182,
+        "recall": 0.8181818181818182,
+        "f1": 0.8181818181818182
+      },
+      {
+        "id": 339,
+        "name": "ceramic Hue",
+        "support": 11,
+        "precision": 0.9,
+        "recall": 0.8181818181818182,
+        "f1": 0.8571428571428572
+      },
+      {
+        "id": 340,
+        "name": "che tac bạc",
+        "support": 7,
+        "precision": 0.8333333333333334,
+        "recall": 0.7142857142857143,
+        "f1": 0.7692307692307692
+      },
+      {
+        "id": 341,
+        "name": "chieu cói",
+        "support": 11,
+        "precision": 0.7857142857142857,
+        "recall": 1.0,
+        "f1": 0.88
+      },
+      {
+        "id": 342,
+        "name": "chạm go",
+        "support": 7,
+        "precision": 0.8333333333333334,
+        "recall": 0.7142857142857143,
+        "f1": 0.7692307692307692
+      },
+      {
+        "id": 343,
+        "name": "chạm khac",
+        "support": 6,
+        "precision": 0.4444444444444444,
+        "recall": 0.6666666666666666,
+        "f1": 0.5333333333333333
+      },
+      {
+        "id": 344,
+        "name": "dệt thảm",
+        "support": 9,
+        "precision": 1.0,
+        "recall": 0.4444444444444444,
+        "f1": 0.6153846153846153
+      },
+      {
+        "id": 345,
+        "name": "giấy dó",
+        "support": 6,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8
+      },
+      {
+        "id": 346,
+        "name": "gốm Chu Đậu",
+        "support": 9,
+        "precision": 1.0,
+        "recall": 0.8888888888888888,
+        "f1": 0.9411764705882353
+      },
+      {
+        "id": 347,
+        "name": "gốm Phù Lang",
+        "support": 7,
+        "precision": 0.625,
+        "recall": 0.7142857142857143,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 348,
+        "name": "gốm su Bat Trang",
+        "support": 8,
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333333333333333
+      },
+      {
+        "id": 349,
+        "name": "khac chữ Han",
+        "support": 6,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 350,
+        "name": "khảm trai",
+        "support": 4,
+        "precision": 0.5,
+        "recall": 0.75,
+        "f1": 0.6
+      },
+      {
+        "id": 351,
+        "name": "kẹo dân gian",
+        "support": 8,
+        "precision": 0.6666666666666666,
+        "recall": 0.75,
+        "f1": 0.7058823529411765
+      },
+      {
+        "id": 352,
+        "name": "lacquer Việt Nam",
+        "support": 6,
+        "precision": 0.3333333333333333,
+        "recall": 0.16666666666666666,
+        "f1": 0.2222222222222222
+      },
+      {
+        "id": 353,
+        "name": "lam banh dẻo",
+        "support": 5,
+        "precision": 0.42857142857142855,
+        "recall": 0.6,
+        "f1": 0.5
+      },
+      {
+        "id": 354,
+        "name": "lam banh in",
+        "support": 8,
+        "precision": 0.16666666666666666,
+        "recall": 0.125,
+        "f1": 0.14285714285714288
+      },
+      {
+        "id": 355,
+        "name": "lam huơng",
+        "support": 6,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8
+      },
+      {
+        "id": 356,
+        "name": "mây tre đan",
+        "support": 7,
+        "precision": 0.625,
+        "recall": 0.7142857142857143,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 357,
+        "name": "múa rối nuớc",
+        "support": 12,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 358,
+        "name": "mặt nạ dân gian",
+        "support": 4,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.888888888888889
+      },
+      {
+        "id": 359,
+        "name": "nón la thu công",
+        "support": 6,
+        "precision": 0.16666666666666666,
+        "recall": 0.16666666666666666,
+        "f1": 0.16666666666666666
+      },
+      {
+        "id": 360,
+        "name": "painting on silk",
+        "support": 10,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6666666666666665
+      },
+      {
+        "id": 361,
+        "name": "puppet water",
+        "support": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 362,
+        "name": "rối nuớc Việt Nam",
+        "support": 6,
+        "precision": 0.6666666666666666,
+        "recall": 0.3333333333333333,
+        "f1": 0.4444444444444444
+      },
+      {
+        "id": 363,
+        "name": "silk painting Vietnam",
+        "support": 3,
+        "precision": 0.42857142857142855,
+        "recall": 1.0,
+        "f1": 0.6
+      },
+      {
+        "id": 364,
+        "name": "su Hue",
+        "support": 7,
+        "precision": 0.3333333333333333,
+        "recall": 0.14285714285714285,
+        "f1": 0.2
+      },
+      {
+        "id": 365,
+        "name": "sơn mai Việt Nam",
+        "support": 6,
+        "precision": 0.2222222222222222,
+        "recall": 0.3333333333333333,
+        "f1": 0.26666666666666666
+      },
+      {
+        "id": 366,
+        "name": "thêu Việt Nam",
+        "support": 5,
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001
+      },
+      {
+        "id": 367,
+        "name": "thảm cói",
+        "support": 8,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": 368,
+        "name": "thổ cẩm dệt",
+        "support": 13,
+        "precision": 0.1,
+        "recall": 0.07692307692307693,
+        "f1": 0.08695652173913043
+      },
+      {
+        "id": 369,
+        "name": "trang suc dân toc",
+        "support": 6,
+        "precision": 0.25,
+        "recall": 0.16666666666666666,
+        "f1": 0.2
+      },
+      {
+        "id": 370,
+        "name": "tranh lụa",
+        "support": 6,
+        "precision": 0.125,
+        "recall": 0.16666666666666666,
+        "f1": 0.14285714285714288
+      },
+      {
+        "id": 371,
+        "name": "tranh sơn mai",
+        "support": 6,
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1": 0.3333333333333333
+      },
+      {
+        "id": 372,
+        "name": "tranh Đông Hồ",
+        "support": 5,
+        "precision": 0.42857142857142855,
+        "recall": 0.6,
+        "f1": 0.5
+      },
+      {
+        "id": 373,
+        "name": "tuợng go",
+        "support": 8,
+        "precision": 1.0,
+        "recall": 0.75,
+        "f1": 0.8571428571428571
+      },
+      {
+        "id": 374,
+        "name": "tuợng đa",
+        "support": 5,
+        "precision": 0.5714285714285714,
+        "recall": 0.8,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 375,
+        "name": "wood carving",
+        "support": 5,
+        "precision": 0.7142857142857143,
+        "recall": 1.0,
+        "f1": 0.8333333333333333
+      },
+      {
+        "id": 376,
+        "name": "đa my nghệ",
+        "support": 6,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": 377,
+        "name": "đan lat",
+        "support": 4,
+        "precision": 0.5,
+        "recall": 0.25,
+        "f1": 0.3333333333333333
+      },
+      {
+        "id": 378,
+        "name": "điêu khac go",
+        "support": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 379,
+        "name": "đúc đồng",
+        "support": 5,
+        "precision": 0.5714285714285714,
+        "recall": 0.8,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 380,
+        "name": "đồ bạc",
+        "support": 5,
+        "precision": 0.4,
+        "recall": 0.4,
+        "f1": 0.4000000000000001
+      },
+      {
+        "id": 381,
+        "name": "đồ đồng",
+        "support": 5,
+        "precision": 0.4444444444444444,
+        "recall": 0.8,
+        "f1": 0.5714285714285714
+      },
+      {
+        "id": 382,
+        "name": "ao ba ba",
+        "support": 9,
+        "precision": 0.7777777777777778,
+        "recall": 0.7777777777777778,
+        "f1": 0.7777777777777778
+      },
+      {
+        "id": 383,
+        "name": "ao choang lemur",
+        "support": 5,
+        "precision": 0.36363636363636365,
+        "recall": 0.8,
+        "f1": 0.5000000000000001
+      },
+      {
+        "id": 384,
+        "name": "ao dai cach tân",
+        "support": 7,
+        "precision": 0.5,
+        "recall": 0.7142857142857143,
+        "f1": 0.588235294117647
+      },
+      {
+        "id": 385,
+        "name": "ao dai cuới",
+        "support": 6,
+        "precision": 0.8333333333333334,
+        "recall": 0.8333333333333334,
+        "f1": 0.8333333333333334
+      },
+      {
+        "id": 386,
+        "name": "ao dai học sinh",
+        "support": 10,
+        "precision": 0.7,
+        "recall": 0.7,
+        "f1": 0.7
+      },
+      {
+        "id": 387,
+        "name": "ao dai nam",
+        "support": 7,
+        "precision": 0.6,
+        "recall": 0.8571428571428571,
+        "f1": 0.7058823529411764
+      },
+      {
+        "id": 388,
+        "name": "ao dai trẻ em",
+        "support": 12,
+        "precision": 0.9,
+        "recall": 0.75,
+        "f1": 0.8181818181818182
+      },
+      {
+        "id": 389,
+        "name": "ao dai Việt Nam",
+        "support": 5,
+        "precision": 0.3333333333333333,
+        "recall": 0.6,
+        "f1": 0.42857142857142855
+      },
+      {
+        "id": 390,
+        "name": "ao gấm Hue",
+        "support": 12,
+        "precision": 0.75,
+        "recall": 0.5,
+        "f1": 0.6
+      },
+      {
+        "id": 391,
+        "name": "ao tu thân",
+        "support": 9,
+        "precision": 0.6,
+        "recall": 0.3333333333333333,
+        "f1": 0.42857142857142855
+      },
+      {
+        "id": 392,
+        "name": "ao yem truyen thống",
+        "support": 6,
+        "precision": 0.36363636363636365,
+        "recall": 0.6666666666666666,
+        "f1": 0.4705882352941177
+      },
+      {
+        "id": 393,
+        "name": "dây chuyen bạc",
+        "support": 10,
+        "precision": 0.8,
+        "recall": 0.8,
+        "f1": 0.8000000000000002
+      },
+      {
+        "id": 394,
+        "name": "giay go",
+        "support": 11,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": 395,
+        "name": "khuyên tai dân toc",
+        "support": 5,
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1": 0.6
+      },
+      {
+        "id": 396,
+        "name": "khăn piêu Thai",
+        "support": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 397,
+        "name": "khăn piêu đầu",
+        "support": 11,
+        "precision": 0.16666666666666666,
+        "recall": 0.18181818181818182,
+        "f1": 0.17391304347826086
+      },
+      {
+        "id": 398,
+        "name": "khăn ran Nam Bo",
+        "support": 12,
+        "precision": 1.0,
+        "recall": 0.8333333333333334,
+        "f1": 0.9090909090909091
+      },
+      {
+        "id": 399,
+        "name": "khăn thổ cẩm",
+        "support": 13,
+        "precision": 1.0,
+        "recall": 0.6153846153846154,
+        "f1": 0.761904761904762
+      },
+      {
+        "id": 400,
+        "name": "khăn đóng Hue",
+        "support": 9,
+        "precision": 0.3333333333333333,
+        "recall": 0.2222222222222222,
+        "f1": 0.26666666666666666
+      },
+      {
+        "id": 401,
+        "name": "nón bai thơ",
+        "support": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 402,
+        "name": "nón la Việt Nam",
+        "support": 5,
+        "precision": 0.1111111111111111,
+        "recall": 0.2,
+        "f1": 0.14285714285714285
+      },
+      {
+        "id": 403,
+        "name": "nón nón la Hue",
+        "support": 10,
+        "precision": 0.45454545454545453,
+        "recall": 0.5,
+        "f1": 0.47619047619047616
+      },
+      {
+        "id": 404,
+        "name": "nón quai thao",
+        "support": 9,
+        "precision": 0.6,
+        "recall": 0.6666666666666666,
+        "f1": 0.631578947368421
+      },
+      {
+        "id": 405,
+        "name": "sarong Chăm",
+        "support": 11,
+        "precision": 0.3333333333333333,
+        "recall": 0.2727272727272727,
+        "f1": 0.3
+      },
+      {
+        "id": 406,
+        "name": "that lung thổ cẩm",
+        "support": 11,
+        "precision": 0.375,
+        "recall": 0.2727272727272727,
+        "f1": 0.3157894736842105
+      },
+      {
+        "id": 407,
+        "name": "thổ cẩm",
+        "support": 8,
+        "precision": 0.1,
+        "recall": 0.125,
+        "f1": 0.11111111111111112
+      },
+      {
+        "id": 408,
+        "name": "trang phục Chăm",
+        "support": 10,
+        "precision": 0.5,
+        "recall": 0.3,
+        "f1": 0.37499999999999994
+      },
+      {
+        "id": 409,
+        "name": "trang phục Cơ Tu",
+        "support": 8,
+        "precision": 0.8333333333333334,
+        "recall": 0.625,
+        "f1": 0.7142857142857143
+      },
+      {
+        "id": 410,
+        "name": "trang phục Dao",
+        "support": 9,
+        "precision": 0.6153846153846154,
+        "recall": 0.8888888888888888,
+        "f1": 0.7272727272727274
+      },
+      {
+        "id": 411,
+        "name": "trang phục dân toc",
+        "support": 5,
+        "precision": 0.125,
+        "recall": 0.2,
+        "f1": 0.15384615384615385
+      },
+      {
+        "id": 412,
+        "name": "trang phục Giay",
+        "support": 8,
+        "precision": 0.5714285714285714,
+        "recall": 0.5,
+        "f1": 0.5333333333333333
+      },
+      {
+        "id": 413,
+        "name": "trang phục HMông",
+        "support": 9,
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1": 0.3333333333333333
+      },
+      {
+        "id": 414,
+        "name": "trang phục Khmer",
+        "support": 7,
+        "precision": 0.5,
+        "recall": 0.7142857142857143,
+        "f1": 0.588235294117647
+      },
+      {
+        "id": 415,
+        "name": "trang phục La Chi",
+        "support": 6,
+        "precision": 0.3333333333333333,
+        "recall": 0.6666666666666666,
+        "f1": 0.4444444444444444
+      },
+      {
+        "id": 416,
+        "name": "trang phục Muong",
+        "support": 7,
+        "precision": 0.6666666666666666,
+        "recall": 0.5714285714285714,
+        "f1": 0.6153846153846153
+      },
+      {
+        "id": 417,
+        "name": "trang phục Nùng",
+        "support": 10,
+        "precision": 0.3333333333333333,
+        "recall": 0.2,
+        "f1": 0.25
+      },
+      {
+        "id": 418,
+        "name": "trang phục Tay",
+        "support": 12,
+        "precision": 0.5833333333333334,
+        "recall": 0.5833333333333334,
+        "f1": 0.5833333333333334
+      },
+      {
+        "id": 419,
+        "name": "trang phục Ê Đê",
+        "support": 8,
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444444444444445
+      },
+      {
+        "id": 420,
+        "name": "turban Chăm",
+        "support": 8,
+        "precision": 0.5454545454545454,
+        "recall": 0.75,
+        "f1": 0.631578947368421
+      },
+      {
+        "id": 421,
+        "name": "túi thổ cẩm",
+        "support": 8,
+        "precision": 0.6153846153846154,
+        "recall": 1.0,
+        "f1": 0.761904761904762
+      },
+      {
+        "id": 422,
+        "name": "vay thổ cẩm",
+        "support": 4,
+        "precision": 0.8,
+        "recall": 1.0,
+        "f1": 0.888888888888889
+      },
+      {
+        "id": 423,
+        "name": "vòng cổ HMông",
+        "support": 9,
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1": 0.3333333333333333
+      },
+      {
+        "id": 424,
+        "name": "vòng tay bạc",
+        "support": 7,
+        "precision": 0.6,
+        "recall": 0.8571428571428571,
+        "f1": 0.7058823529411764
+      },
+      {
+        "id": 425,
+        "name": "yem đao",
+        "support": 12,
+        "precision": 0.7777777777777778,
+        "recall": 0.5833333333333334,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 426,
+        "name": "ban bi",
+        "support": 14,
+        "precision": 0.7857142857142857,
+        "recall": 0.7857142857142857,
+        "f1": 0.7857142857142857
+      },
+      {
+        "id": 427,
+        "name": "buffalo fighting",
+        "support": 6,
+        "precision": 0.4444444444444444,
+        "recall": 0.6666666666666666,
+        "f1": 0.5333333333333333
+      },
+      {
+        "id": 428,
+        "name": "bơi sông",
+        "support": 8,
+        "precision": 0.7142857142857143,
+        "recall": 0.625,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 429,
+        "name": "bịt mat bat dê",
+        "support": 8,
+        "precision": 0.8333333333333334,
+        "recall": 0.625,
+        "f1": 0.7142857142857143
+      },
+      {
+        "id": 430,
+        "name": "chơi chuyen",
+        "support": 8,
+        "precision": 0.2,
+        "recall": 0.125,
+        "f1": 0.15384615384615385
+      },
+      {
+        "id": 431,
+        "name": "chơi lò cò",
+        "support": 8,
+        "precision": 0.8333333333333334,
+        "recall": 0.625,
+        "f1": 0.7142857142857143
+      },
+      {
+        "id": 432,
+        "name": "chơi đan",
+        "support": 5,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091
+      },
+      {
+        "id": 433,
+        "name": "chọi trâu",
+        "support": 8,
+        "precision": 0.18181818181818182,
+        "recall": 0.25,
+        "f1": 0.2105263157894737
+      },
+      {
+        "id": 434,
+        "name": "co nguoi",
+        "support": 10,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6666666666666665
+      },
+      {
+        "id": 435,
+        "name": "cockfighting Vietnam",
+        "support": 10,
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1": 0.888888888888889
+      },
+      {
+        "id": 436,
+        "name": "hat dân ca",
+        "support": 13,
+        "precision": 0.1,
+        "recall": 0.07692307692307693,
+        "f1": 0.08695652173913043
+      },
+      {
+        "id": 437,
+        "name": "hide seek Vietnam",
+        "support": 9,
+        "precision": 0.5,
+        "recall": 0.2222222222222222,
+        "f1": 0.30769230769230765
+      },
+      {
+        "id": 438,
+        "name": "hoi vật lang",
+        "support": 12,
+        "precision": 0.4166666666666667,
+        "recall": 0.4166666666666667,
+        "f1": 0.4166666666666667
+      },
+      {
+        "id": 439,
+        "name": "jump rope Vietnam",
+        "support": 9,
+        "precision": 0.6666666666666666,
+        "recall": 0.4444444444444444,
+        "f1": 0.5333333333333333
+      },
+      {
+        "id": 440,
+        "name": "kites flying Vietnam",
+        "support": 10,
+        "precision": 0.5555555555555556,
+        "recall": 0.5,
+        "f1": 0.5263157894736842
+      },
+      {
+        "id": 441,
+        "name": "kéo co Việt Nam",
+        "support": 7,
+        "precision": 0.5,
+        "recall": 0.5714285714285714,
+        "f1": 0.5333333333333333
+      },
+      {
+        "id": 442,
+        "name": "kể chuyện",
+        "support": 11,
+        "precision": 0.875,
+        "recall": 0.6363636363636364,
+        "f1": 0.7368421052631579
+      },
+      {
+        "id": 443,
+        "name": "marbles Vietnam",
+        "support": 8,
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666
+      },
+      {
+        "id": 444,
+        "name": "múa lân trẻ em",
+        "support": 12,
+        "precision": 0.6,
+        "recall": 0.5,
+        "f1": 0.5454545454545454
+      },
+      {
+        "id": 445,
+        "name": "múa rồng",
+        "support": 9,
+        "precision": 0.375,
+        "recall": 0.3333333333333333,
+        "f1": 0.35294117647058826
+      },
+      {
+        "id": 446,
+        "name": "nhảy dây truyen thống",
+        "support": 9,
+        "precision": 0.7142857142857143,
+        "recall": 0.5555555555555556,
+        "f1": 0.6250000000000001
+      },
+      {
+        "id": 447,
+        "name": "nhảy sạp",
+        "support": 13,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 448,
+        "name": "ném còn",
+        "support": 11,
+        "precision": 0.3333333333333333,
+        "recall": 0.18181818181818182,
+        "f1": 0.23529411764705885
+      },
+      {
+        "id": 449,
+        "name": "ném ga bông",
+        "support": 10,
+        "precision": 0.6666666666666666,
+        "recall": 0.2,
+        "f1": 0.30769230769230765
+      },
+      {
+        "id": 450,
+        "name": "seesaw Vietnam",
+        "support": 5,
+        "precision": 0.3333333333333333,
+        "recall": 0.2,
+        "f1": 0.25
+      },
+      {
+        "id": 451,
+        "name": "spinning top Vietnam",
+        "support": 8,
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.5
+      },
+      {
+        "id": 452,
+        "name": "thả dieu",
+        "support": 6,
+        "precision": 0.6666666666666666,
+        "recall": 0.3333333333333333,
+        "f1": 0.4444444444444444
+      },
+      {
+        "id": 453,
+        "name": "thả vòng tre",
+        "support": 8,
+        "precision": 1.0,
+        "recall": 0.875,
+        "f1": 0.9333333333333333
+      },
+      {
+        "id": 454,
+        "name": "thổi kèn",
+        "support": 5,
+        "precision": 0.3333333333333333,
+        "recall": 0.4,
+        "f1": 0.3636363636363636
+      },
+      {
+        "id": 455,
+        "name": "trèo cây",
+        "support": 3,
+        "precision": 1.0,
+        "recall": 0.6666666666666666,
+        "f1": 0.8
+      },
+      {
+        "id": 456,
+        "name": "trò chơi dân gian Việt Nam",
+        "support": 7,
+        "precision": 0.25,
+        "recall": 0.2857142857142857,
+        "f1": 0.26666666666666666
+      },
+      {
+        "id": 457,
+        "name": "tung còn",
+        "support": 4,
+        "precision": 0.4,
+        "recall": 0.5,
+        "f1": 0.4444444444444445
+      },
+      {
+        "id": 458,
+        "name": "wrestling traditional",
+        "support": 6,
+        "precision": 0.5714285714285714,
+        "recall": 0.6666666666666666,
+        "f1": 0.6153846153846153
+      },
+      {
+        "id": 459,
+        "name": "ô ăn quan",
+        "support": 6,
+        "precision": 0.3076923076923077,
+        "recall": 0.6666666666666666,
+        "f1": 0.42105263157894735
+      },
+      {
+        "id": 460,
+        "name": "đa cầu",
+        "support": 11,
+        "precision": 0.7142857142857143,
+        "recall": 0.45454545454545453,
+        "f1": 0.5555555555555556
+      },
+      {
+        "id": 461,
+        "name": "đanh chuyen",
+        "support": 4,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 462,
+        "name": "đanh khăng",
+        "support": 4,
+        "precision": 0.2857142857142857,
+        "recall": 0.5,
+        "f1": 0.36363636363636365
+      },
+      {
+        "id": 463,
+        "name": "đanh quay tre",
+        "support": 6,
+        "precision": 0.16666666666666666,
+        "recall": 0.16666666666666666,
+        "f1": 0.16666666666666666
+      },
+      {
+        "id": 464,
+        "name": "đanh quay truyen thống",
+        "support": 6,
+        "precision": 0.4,
+        "recall": 0.3333333333333333,
+        "f1": 0.3636363636363636
+      },
+      {
+        "id": 465,
+        "name": "đanh trống",
+        "support": 8,
+        "precision": 0.6666666666666666,
+        "recall": 0.75,
+        "f1": 0.7058823529411765
+      },
+      {
+        "id": 466,
+        "name": "đanh đao",
+        "support": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 467,
+        "name": "đi ca kheo",
+        "support": 5,
+        "precision": 0.6,
+        "recall": 0.6,
+        "f1": 0.6
+      },
+      {
+        "id": 468,
+        "name": "đu tiên",
+        "support": 9,
+        "precision": 0.875,
+        "recall": 0.7777777777777778,
+        "f1": 0.823529411764706
+      },
+      {
+        "id": 469,
+        "name": "đua thuyen",
+        "support": 10,
+        "precision": 0.2222222222222222,
+        "recall": 0.2,
+        "f1": 0.2105263157894737
+      },
+      {
+        "id": 470,
+        "name": "đập niêu",
+        "support": 5,
+        "precision": 0.5,
+        "recall": 0.2,
+        "f1": 0.28571428571428575
+      },
+      {
+        "id": 471,
+        "name": "đọc thơ",
+        "support": 5,
+        "precision": 0.2222222222222222,
+        "recall": 0.4,
+        "f1": 0.2857142857142857
+      },
+      {
+        "id": 472,
+        "name": "ca Hue",
+        "support": 7,
+        "precision": 0.5,
+        "recall": 0.7142857142857143,
+        "f1": 0.588235294117647
+      },
+      {
+        "id": 473,
+        "name": "Ca trù performance",
+        "support": 9,
+        "precision": 0.3076923076923077,
+        "recall": 0.4444444444444444,
+        "f1": 0.3636363636363637
+      },
+      {
+        "id": 474,
+        "name": "Chèo opera",
+        "support": 7,
+        "precision": 0.2857142857142857,
+        "recall": 0.2857142857142857,
+        "f1": 0.2857142857142857
+      },
+      {
+        "id": 475,
+        "name": "Cải luơng",
+        "support": 7,
+        "precision": 0.5,
+        "recall": 0.7142857142857143,
+        "f1": 0.588235294117647
+      },
+      {
+        "id": 476,
+        "name": "dragon dance",
+        "support": 8,
+        "precision": 0.5,
+        "recall": 0.625,
+        "f1": 0.5555555555555556
+      },
+      {
+        "id": 477,
+        "name": "dân ca quan họ",
+        "support": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 478,
+        "name": "folk tales Vietnam",
+        "support": 8,
+        "precision": 0.125,
+        "recall": 0.125,
+        "f1": 0.125
+      },
+      {
+        "id": 479,
+        "name": "folklore Vietnam",
+        "support": 9,
+        "precision": 0.38461538461538464,
+        "recall": 0.5555555555555556,
+        "f1": 0.4545454545454546
+      },
+      {
+        "id": 480,
+        "name": "hat chèo",
+        "support": 9,
+        "precision": 0.2,
+        "recall": 0.1111111111111111,
+        "f1": 0.14285714285714285
+      },
+      {
+        "id": 481,
+        "name": "hat chầu văn",
+        "support": 11,
+        "precision": 0.2,
+        "recall": 0.09090909090909091,
+        "f1": 0.12500000000000003
+      },
+      {
+        "id": 482,
+        "name": "hat dân ca",
+        "support": 9,
+        "precision": 0.05263157894736842,
+        "recall": 0.1111111111111111,
+        "f1": 0.07142857142857142
+      },
+      {
+        "id": 483,
+        "name": "hat quan họ Bac Ninh",
+        "support": 11,
+        "precision": 0.2,
+        "recall": 0.2727272727272727,
+        "f1": 0.23076923076923075
+      },
+      {
+        "id": 484,
+        "name": "hat ru",
+        "support": 8,
+        "precision": 0.4444444444444444,
+        "recall": 0.5,
+        "f1": 0.47058823529411764
+      },
+      {
+        "id": 485,
+        "name": "hat soong cọ",
+        "support": 6,
+        "precision": 0.5,
+        "recall": 0.8333333333333334,
+        "f1": 0.625
+      },
+      {
+        "id": 486,
+        "name": "hat văn",
+        "support": 9,
+        "precision": 0.125,
+        "recall": 0.1111111111111111,
+        "f1": 0.11764705882352941
+      },
+      {
+        "id": 487,
+        "name": "hat văn ritual",
+        "support": 8,
+        "precision": 0.2,
+        "recall": 0.125,
+        "f1": 0.15384615384615385
+      },
+      {
+        "id": 488,
+        "name": "hat xoan",
+        "support": 3,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      },
+      {
+        "id": 489,
+        "name": "hò khoan",
+        "support": 9,
+        "precision": 0.5714285714285714,
+        "recall": 0.4444444444444444,
+        "f1": 0.5
+      },
+      {
+        "id": 490,
+        "name": "hò Nghệ Tinh",
+        "support": 10,
+        "precision": 0.45454545454545453,
+        "recall": 0.5,
+        "f1": 0.47619047619047616
+      },
+      {
+        "id": 491,
+        "name": "lion dance Vietnam",
+        "support": 6,
+        "precision": 0.5,
+        "recall": 0.16666666666666666,
+        "f1": 0.25
+      },
+      {
+        "id": 492,
+        "name": "múa bóng roi",
+        "support": 11,
+        "precision": 0.75,
+        "recall": 0.5454545454545454,
+        "f1": 0.631578947368421
+      },
+      {
+        "id": 493,
+        "name": "múa lụa",
+        "support": 6,
+        "precision": 0.8333333333333334,
+        "recall": 0.8333333333333334,
+        "f1": 0.8333333333333334
+      },
+      {
+        "id": 494,
+        "name": "múa rối nuớc",
+        "support": 8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 495,
+        "name": "múa sạp",
+        "support": 9,
+        "precision": 0.0625,
+        "recall": 0.1111111111111111,
+        "f1": 0.08
+      },
+      {
+        "id": 496,
+        "name": "múa xoang",
+        "support": 6,
+        "precision": 0.3,
+        "recall": 0.5,
+        "f1": 0.37499999999999994
+      },
+      {
+        "id": 497,
+        "name": "puppet show Vietnam",
+        "support": 7,
+        "precision": 0.14285714285714285,
+        "recall": 0.14285714285714285,
+        "f1": 0.14285714285714285
+      },
+      {
+        "id": 498,
+        "name": "quan họ singing",
+        "support": 13,
+        "precision": 0.36363636363636365,
+        "recall": 0.3076923076923077,
+        "f1": 0.33333333333333337
+      },
+      {
+        "id": 499,
+        "name": "rối nuớc Thăng Long",
+        "support": 6,
+        "precision": 0.1,
+        "recall": 0.16666666666666666,
+        "f1": 0.125
+      },
+      {
+        "id": 500,
+        "name": "traditional dance",
+        "support": 10,
+        "precision": 0.5555555555555556,
+        "recall": 0.5,
+        "f1": 0.5263157894736842
+      },
+      {
+        "id": 501,
+        "name": "traditional storytelling",
+        "support": 13,
+        "precision": 0.9,
+        "recall": 0.6923076923076923,
+        "f1": 0.7826086956521738
+      },
+      {
+        "id": 502,
+        "name": "Tuồng classical opera",
+        "support": 9,
+        "precision": 0.25,
+        "recall": 0.1111111111111111,
+        "f1": 0.15384615384615383
+      },
+      {
+        "id": 503,
+        "name": "vi giặm",
+        "support": 11,
+        "precision": 0.6,
+        "recall": 0.5454545454545454,
+        "f1": 0.5714285714285713
+      },
+      {
+        "id": 504,
+        "name": "Vietnamese folk songs",
+        "support": 6,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 505,
+        "name": "water puppets Vietnam",
+        "support": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      {
+        "id": 506,
+        "name": "xẩm singing",
+        "support": 7,
+        "precision": 0.4444444444444444,
+        "recall": 0.5714285714285714,
+        "f1": 0.5
+      }
+    ]
+  }
+}

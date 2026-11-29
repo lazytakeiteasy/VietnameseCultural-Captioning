@@ -1,0 +1,35 @@
+{
+  "cond_source": "pred",
+  "decode": "joint",
+  "n": 500,
+  "BLEU-1": 0.5017745342375215,
+  "BLEU-2": 0.37094258371077865,
+  "BLEU-3": 0.27595793675518676,
+  "BLEU-4": 0.21047368395111146,
+  "METEOR_exact": 0.45032258757133947,
+  "ROUGE-L": 0.32316754193293346,
+  "CIDEr-D": 0.4283981839763528,
+  "avg_len_words": 135.39,
+  "repeat_4gram_rate": 0.0005891683661908,
+  "unique_caption_ratio": 0.998,
+  "object_name_mention_rate": 0.342,
+  "cls_obj_acc": 0.578,
+  "cls_cat_acc": 0.82,
+  "subset_obj_correct": {
+    "n": 289,
+    "BLEU-4": 0.220643988885343,
+    "METEOR_exact": 0.46294865133980595,
+    "ROUGE-L": 0.33079690070003864,
+    "CIDEr-D": 0.47365060298163,
+    "object_name_mention_rate": 0.5051903114186851
+  },
+  "subset_obj_wrong": {
+    "n": 211,
+    "BLEU-4": 0.19654212373957997,
+    "METEOR_exact": 0.43302906895007515,
+    "ROUGE-L": 0.3127178514888888,
+    "CIDEr-D": 0.37470697443755263,
+    "object_name_mention_rate": 0.11848341232227488
+  },
+  "caption_type": "cultural"
+}

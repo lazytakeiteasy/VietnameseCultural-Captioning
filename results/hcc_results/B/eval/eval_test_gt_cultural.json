@@ -1,0 +1,19 @@
+{
+  "cond_source": "gt",
+  "decode": "joint",
+  "n": 500,
+  "BLEU-1": 0.49597559270489894,
+  "BLEU-2": 0.3643480136093501,
+  "BLEU-3": 0.2694917381148054,
+  "BLEU-4": 0.2045430267508134,
+  "METEOR_exact": 0.444178667767869,
+  "ROUGE-L": 0.31771657940956927,
+  "CIDEr-D": 0.41435536363856096,
+  "avg_len_words": 135.084,
+  "repeat_4gram_rate": 0.0002725538293813028,
+  "unique_caption_ratio": 0.998,
+  "object_name_mention_rate": 0.3,
+  "cls_obj_acc": 0.6,
+  "cls_cat_acc": 0.83,
+  "caption_type": "cultural"
+}

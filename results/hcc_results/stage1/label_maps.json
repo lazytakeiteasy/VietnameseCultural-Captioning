@@ -1,0 +1,3096 @@
+{
+  "category": {
+    "0": {
+      "id": "am_thuc",
+      "display": "Ẩm thực"
+    },
+    "1": {
+      "id": "doi_song_hang_ngay",
+      "display": "Đời sống hằng ngày"
+    },
+    "2": {
+      "id": "giao_thong",
+      "display": "Giao thông"
+    },
+    "3": {
+      "id": "kien_truc",
+      "display": "Kiến trúc"
+    },
+    "4": {
+      "id": "le_hoi",
+      "display": "Lễ hội"
+    },
+    "5": {
+      "id": "nhac_cu",
+      "display": "Nhạc cụ"
+    },
+    "6": {
+      "id": "phong_canh",
+      "display": "Phong cảnh"
+    },
+    "7": {
+      "id": "the_thao_truyen_thong",
+      "display": "Thể thao truyền thống"
+    },
+    "8": {
+      "id": "thu_cong_my_nghe",
+      "display": "Thủ công mỹ nghệ"
+    },
+    "9": {
+      "id": "trang_phuc",
+      "display": "Trang phục"
+    },
+    "10": {
+      "id": "tro_choi_dan_gian",
+      "display": "Trò chơi dân gian"
+    },
+    "11": {
+      "id": "van_hoa_dan_gian",
+      "display": "Văn hoá dân gian"
+    }
+  },
+  "object": {
+    "0": {
+      "name": "banh bao",
+      "display": "banh bao",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "1": {
+      "name": "banh bot lọc",
+      "display": "banh bot lọc",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "2": {
+      "name": "banh chay",
+      "display": "banh chay",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "3": {
+      "name": "banh chung gù",
+      "display": "banh chung gù",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "4": {
+      "name": "banh chung tet",
+      "display": "banh chung Tet",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "5": {
+      "name": "banh cuốn",
+      "display": "banh cuốn",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "6": {
+      "name": "banh căn phan thiet",
+      "display": "banh căn Phan Thiet",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "7": {
+      "name": "banh day",
+      "display": "banh day",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "8": {
+      "name": "banh flan",
+      "display": "banh flan",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "9": {
+      "name": "banh gai",
+      "display": "banh gai",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "10": {
+      "name": "banh gio",
+      "display": "banh gio",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "11": {
+      "name": "banh in",
+      "display": "banh in",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "12": {
+      "name": "banh it",
+      "display": "banh it",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "13": {
+      "name": "banh khọt",
+      "display": "banh khọt",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "14": {
+      "name": "banh mi việt nam",
+      "display": "banh mi Việt Nam",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "15": {
+      "name": "banh pia",
+      "display": "banh pia",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "16": {
+      "name": "banh ran",
+      "display": "banh ran",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "17": {
+      "name": "banh trang nuớng",
+      "display": "banh trang nuớng",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "18": {
+      "name": "banh tét",
+      "display": "banh tét",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "19": {
+      "name": "banh xèo",
+      "display": "banh xèo",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "20": {
+      "name": "banh đậu xanh",
+      "display": "banh đậu xanh",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "21": {
+      "name": "bún bò hue",
+      "display": "bún bò Hue",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "22": {
+      "name": "bún chả ha noi",
+      "display": "bún chả Ha Noi",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "23": {
+      "name": "bún thịt nuớng",
+      "display": "bún thịt nuớng",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "24": {
+      "name": "ca phê phin",
+      "display": "ca phê phin",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "25": {
+      "name": "canh chua",
+      "display": "canh chua",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "26": {
+      "name": "cao lầu hoi an",
+      "display": "cao lầu Hoi An",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "27": {
+      "name": "chao ca",
+      "display": "chao ca",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "28": {
+      "name": "chao lòng",
+      "display": "chao lòng",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "29": {
+      "name": "chè buởi",
+      "display": "chè buởi",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "30": {
+      "name": "chè việt nam",
+      "display": "chè Việt Nam",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "31": {
+      "name": "chả ca la vọng",
+      "display": "chả ca La Vọng",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "32": {
+      "name": "chả lụa",
+      "display": "chả lụa",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "33": {
+      "name": "chả que hung yên",
+      "display": "chả que Hung Yên",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "34": {
+      "name": "cơm tấm sai gòn",
+      "display": "cơm tấm Sai Gòn",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "35": {
+      "name": "cơm âm phu hue",
+      "display": "cơm âm phu Hue",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "36": {
+      "name": "ga nuớng",
+      "display": "ga nuớng",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "37": {
+      "name": "giò thu",
+      "display": "giò thu",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "38": {
+      "name": "goi cuốn",
+      "display": "goi cuốn",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "39": {
+      "name": "kẹo dua ben tre",
+      "display": "kẹo dua Ben Tre",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "40": {
+      "name": "mam ruốc",
+      "display": "mam ruốc",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "41": {
+      "name": "mam tôm",
+      "display": "mam tôm",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "42": {
+      "name": "mi quảng",
+      "display": "mi Quảng",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "43": {
+      "name": "mut tet",
+      "display": "mut Tet",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "44": {
+      "name": "nem chua",
+      "display": "nem chua",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "45": {
+      "name": "nem nuớng",
+      "display": "nem nuớng",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "46": {
+      "name": "nuớc mam phú quốc",
+      "display": "nuớc mam Phú Quốc",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "47": {
+      "name": "phở việt nam",
+      "display": "phở Việt Nam",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "48": {
+      "name": "tuơng ớt",
+      "display": "tuơng ớt",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "49": {
+      "name": "tôm khô",
+      "display": "tôm khô",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "50": {
+      "name": "vịt quay",
+      "display": "vịt quay",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "51": {
+      "name": "xôi gấc",
+      "display": "xôi gấc",
+      "category": "am_thuc",
+      "parent_id": 0
+    },
+    "52": {
+      "name": "ban hang rong",
+      "display": "ban hang rong",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "53": {
+      "name": "ban tho gia tiên",
+      "display": "ban tho gia tiên",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "54": {
+      "name": "bữa cơm gia đinh",
+      "display": "bữa cơm gia đinh",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "55": {
+      "name": "chăn trâu bò",
+      "display": "chăn trâu bò",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "56": {
+      "name": "chăn vịt",
+      "display": "chăn vịt",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "57": {
+      "name": "chợ ben thanh",
+      "display": "chợ Ben Thanh",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "58": {
+      "name": "chợ nổi cần thơ",
+      "display": "chợ nổi Cần Thơ",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "59": {
+      "name": "chợ quê việt nam",
+      "display": "chợ quê Việt Nam",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "60": {
+      "name": "chợ việt nam",
+      "display": "chợ Việt Nam",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "61": {
+      "name": "chợ đồng xuân",
+      "display": "chợ Đồng Xuân",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "62": {
+      "name": "coffee shop vietnam",
+      "display": "coffee shop Vietnam",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "63": {
+      "name": "công việc hang ngay",
+      "display": "công việc hang ngay",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "64": {
+      "name": "cấy lúa",
+      "display": "cấy lúa",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "65": {
+      "name": "fishing village vietnam",
+      "display": "fishing village Vietnam",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "66": {
+      "name": "gia đinh việt nam",
+      "display": "gia đinh Việt Nam",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "67": {
+      "name": "học sinh việt nam",
+      "display": "học sinh Việt Nam",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "68": {
+      "name": "khu phố việt nam",
+      "display": "khu phố Việt Nam",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "69": {
+      "name": "lang chai",
+      "display": "lang chai",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "70": {
+      "name": "lang dệt",
+      "display": "lang dệt",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "71": {
+      "name": "lang gốm",
+      "display": "lang gốm",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "72": {
+      "name": "lang nghe việt nam",
+      "display": "lang nghe Việt Nam",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "73": {
+      "name": "lớp học",
+      "display": "lớp học",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "74": {
+      "name": "nha bep việt nam",
+      "display": "nha bep Việt Nam",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "75": {
+      "name": "nuôi ca",
+      "display": "nuôi ca",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "76": {
+      "name": "nuôi tôm",
+      "display": "nuôi tôm",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "77": {
+      "name": "nông dân việt nam",
+      "display": "nông dân Việt Nam",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "78": {
+      "name": "quan ca phê via hè",
+      "display": "quan ca phê via hè",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "79": {
+      "name": "quan ăn đuong phố",
+      "display": "quan ăn đuong phố",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "80": {
+      "name": "rice farming vietnam",
+      "display": "rice farming Vietnam",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "81": {
+      "name": "sinh hoạt lang quê",
+      "display": "sinh hoạt lang quê",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "82": {
+      "name": "street food vietnam",
+      "display": "street food Vietnam",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "83": {
+      "name": "sân chơi",
+      "display": "sân chơi",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "84": {
+      "name": "tet celebration family",
+      "display": "Tet celebration family",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "85": {
+      "name": "thu hoạch lúa",
+      "display": "thu hoạch lúa",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "86": {
+      "name": "traditional market",
+      "display": "traditional market",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "87": {
+      "name": "vietnamese family",
+      "display": "Vietnamese family",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "88": {
+      "name": "vietnamese kitchen",
+      "display": "Vietnamese kitchen",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "89": {
+      "name": "vietnamese school",
+      "display": "Vietnamese school",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "90": {
+      "name": "vietnamese wedding",
+      "display": "Vietnamese wedding",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "91": {
+      "name": "việt nam daily life",
+      "display": "Việt Nam daily life",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "92": {
+      "name": "xe hang rong",
+      "display": "xe hang rong",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "93": {
+      "name": "đoi sống thanh phố",
+      "display": "đoi sống thanh phố",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "94": {
+      "name": "đập lúa",
+      "display": "đập lúa",
+      "category": "doi_song_hang_ngay",
+      "parent_id": 1
+    },
+    "95": {
+      "name": "basket boat",
+      "display": "basket boat",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "96": {
+      "name": "boat mekong delta",
+      "display": "boat Mekong delta",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "97": {
+      "name": "cyclo vietnam",
+      "display": "cyclo Vietnam",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "98": {
+      "name": "dragon boat vietnam",
+      "display": "dragon boat Vietnam",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "99": {
+      "name": "ghe bầu",
+      "display": "ghe bầu",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "100": {
+      "name": "grab bike",
+      "display": "grab bike",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "101": {
+      "name": "kiệu hoa",
+      "display": "kiệu hoa",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "102": {
+      "name": "motorbike vietnam street",
+      "display": "motorbike Vietnam street",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "103": {
+      "name": "palanquin vietnam",
+      "display": "palanquin Vietnam",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "104": {
+      "name": "taxi việt nam",
+      "display": "taxi Việt Nam",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "105": {
+      "name": "thuyen kayak",
+      "display": "thuyen kayak",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "106": {
+      "name": "thuyen thúng",
+      "display": "thuyen thúng",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "107": {
+      "name": "thúng chai",
+      "display": "thúng chai",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "108": {
+      "name": "traditional boat vietnam",
+      "display": "traditional boat Vietnam",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "109": {
+      "name": "train vietnam",
+      "display": "train Vietnam",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "110": {
+      "name": "vietnamese transportation",
+      "display": "Vietnamese transportation",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "111": {
+      "name": "xe buyt việt nam",
+      "display": "xe buyt Việt Nam",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "112": {
+      "name": "xe bò",
+      "display": "xe bò",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "113": {
+      "name": "xe container vietnam",
+      "display": "xe container Vietnam",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "114": {
+      "name": "xe kéo",
+      "display": "xe kéo",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "115": {
+      "name": "xe lam",
+      "display": "xe lam",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "116": {
+      "name": "xe may việt nam",
+      "display": "xe may Việt Nam",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "117": {
+      "name": "xe trâu",
+      "display": "xe trâu",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "118": {
+      "name": "xe ôm",
+      "display": "xe ôm",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "119": {
+      "name": "xe điện việt nam",
+      "display": "xe điện Việt Nam",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "120": {
+      "name": "đò nang",
+      "display": "đò nang",
+      "category": "giao_thong",
+      "parent_id": 2
+    },
+    "121": {
+      "name": "biệt thự phap",
+      "display": "biệt thự Phap",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "122": {
+      "name": "buu điện sai gòn",
+      "display": "buu điện Sai Gòn",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "123": {
+      "name": "chùa ba đen",
+      "display": "chùa Ba Đen",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "124": {
+      "name": "chùa bai đinh",
+      "display": "chùa Bai Đinh",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "125": {
+      "name": "chùa cao đai",
+      "display": "chùa Cao Đai",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "126": {
+      "name": "chùa jade emperor",
+      "display": "chùa Jade Emperor",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "127": {
+      "name": "chùa mot cot",
+      "display": "chùa Mot Cot",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "128": {
+      "name": "chùa ngọc hoang",
+      "display": "chùa Ngọc Hoang",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "129": {
+      "name": "chùa tam chúc",
+      "display": "chùa Tam Chúc",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "130": {
+      "name": "chùa trấn quốc",
+      "display": "chùa Trấn Quốc",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "131": {
+      "name": "chùa việt nam",
+      "display": "chùa Việt Nam",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "132": {
+      "name": "chợ đồng xuân",
+      "display": "chợ Đồng Xuân",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "133": {
+      "name": "cot co ha noi",
+      "display": "cot co Ha Noi",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "134": {
+      "name": "cung an định",
+      "display": "cung An Định",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "135": {
+      "name": "cầu cầu",
+      "display": "cầu Cầu",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "136": {
+      "name": "cầu long biên",
+      "display": "cầu Long Biên",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "137": {
+      "name": "cầu nhật bản hoi an",
+      "display": "cầu Nhật Bản Hoi An",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "138": {
+      "name": "cầu thê húc",
+      "display": "cầu Thê Húc",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "139": {
+      "name": "cổng thanh ha noi",
+      "display": "cổng thanh Ha Noi",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "140": {
+      "name": "dinh đoc lập",
+      "display": "dinh Đoc Lập",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "141": {
+      "name": "hoang thanh thăng long",
+      "display": "hoang thanh Thăng Long",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "142": {
+      "name": "kien trúc gothic",
+      "display": "kien trúc Gothic",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "143": {
+      "name": "kien trúc hue",
+      "display": "kien trúc Hue",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "144": {
+      "name": "kinh thanh hue",
+      "display": "kinh thanh Hue",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "145": {
+      "name": "lăng hồ chi minh",
+      "display": "lăng Hồ Chi Minh",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "146": {
+      "name": "lăng khải định",
+      "display": "lăng Khải Định",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "147": {
+      "name": "lăng minh mạng",
+      "display": "lăng Minh Mạng",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "148": {
+      "name": "lăng tu đuc",
+      "display": "lăng Tu Đuc",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "149": {
+      "name": "nha bac hồ",
+      "display": "nha Bac Hồ",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "150": {
+      "name": "nha cổ hoi an",
+      "display": "nha cổ Hoi An",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "151": {
+      "name": "nha dai ê đê",
+      "display": "nha dai Ê Đê",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "152": {
+      "name": "nha hat lớn ha noi",
+      "display": "nha hat Lớn Ha Noi",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "153": {
+      "name": "nha rồng hcmc",
+      "display": "nha rồng HCMC",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "154": {
+      "name": "nha san hmông",
+      "display": "nha san HMông",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "155": {
+      "name": "nha san tây bac",
+      "display": "nha san Tây Bac",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "156": {
+      "name": "nha tho thanh thất",
+      "display": "nha tho thanh thất",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "157": {
+      "name": "nha tho đuc ba",
+      "display": "nha tho Đuc Ba",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "158": {
+      "name": "nha truyen thống mien tây",
+      "display": "nha truyen thống mien Tây",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "159": {
+      "name": "nha vuon hue",
+      "display": "nha vuon Hue",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "160": {
+      "name": "phu chu tịch",
+      "display": "phu Chu tịch",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "161": {
+      "name": "phố cổ ha noi",
+      "display": "phố cổ Ha Noi",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "162": {
+      "name": "quảng truong ba đinh",
+      "display": "quảng truong Ba Đinh",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "163": {
+      "name": "ruong bậc thang kien trúc",
+      "display": "ruong bậc thang kien trúc",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "164": {
+      "name": "thap rùa",
+      "display": "thap Rùa",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "165": {
+      "name": "văn mieu quốc tử giam",
+      "display": "Văn Mieu Quốc Tử Giam",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "166": {
+      "name": "đen bạch ma",
+      "display": "đen Bạch Ma",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "167": {
+      "name": "đen hùng",
+      "display": "đen Hùng",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "168": {
+      "name": "đen ngọc sơn",
+      "display": "đen Ngọc Sơn",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "169": {
+      "name": "đinh bảng",
+      "display": "đinh Bảng",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "170": {
+      "name": "đinh lang việt nam",
+      "display": "đinh lang Việt Nam",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "171": {
+      "name": "đinh đen lu",
+      "display": "đinh Đen Lu",
+      "category": "kien_truc",
+      "parent_id": 3
+    },
+    "172": {
+      "name": "buffalo fighting festival",
+      "display": "Buffalo fighting festival",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "173": {
+      "name": "festival hue",
+      "display": "festival Hue",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "174": {
+      "name": "gióng festival",
+      "display": "Gióng festival",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "175": {
+      "name": "kate festival",
+      "display": "Kate festival",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "176": {
+      "name": "le 20 11",
+      "display": "le 20 11",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "177": {
+      "name": "le 8 3",
+      "display": "le 8 3",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "178": {
+      "name": "le gio tổ hùng vuơng",
+      "display": "le gio tổ Hùng Vuơng",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "179": {
+      "name": "le hoi banh chung",
+      "display": "le hoi banh chung",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "180": {
+      "name": "le hoi bunpchum",
+      "display": "le hoi Bunpchum",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "181": {
+      "name": "le hoi café",
+      "display": "le hoi café",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "182": {
+      "name": "le hoi chaul chnam thmey",
+      "display": "le hoi Chaul Chnam Thmey",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "183": {
+      "name": "le hoi chùa huơng",
+      "display": "le hoi chùa Huơng",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "184": {
+      "name": "le hoi chọi trâu",
+      "display": "le hoi chọi trâu",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "185": {
+      "name": "le hoi cúng ơn",
+      "display": "le hoi cúng ơn",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "186": {
+      "name": "le hoi cầu ngu",
+      "display": "le hoi cầu ngu",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "187": {
+      "name": "le hoi dôn ta",
+      "display": "le hoi Dôn Ta",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "188": {
+      "name": "le hoi ghe ngo",
+      "display": "le hoi Ghe Ngo",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "189": {
+      "name": "le hoi hai lúa",
+      "display": "le hoi hai lúa",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "190": {
+      "name": "le hoi harvest",
+      "display": "le hoi harvest",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "191": {
+      "name": "le hoi hoa anh đao",
+      "display": "le hoi hoa anh đao",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "192": {
+      "name": "le hoi hoa ban",
+      "display": "le hoi hoa ban",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "193": {
+      "name": "le hoi lang",
+      "display": "le hoi lang",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "194": {
+      "name": "le hoi múa lân",
+      "display": "le hoi múa lân",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "195": {
+      "name": "le hoi nang hai",
+      "display": "le hoi Nang Hai",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "196": {
+      "name": "le hoi nuớc",
+      "display": "le hoi nuớc",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "197": {
+      "name": "le hoi ném còn",
+      "display": "le hoi ném còn",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "198": {
+      "name": "le hoi phao hoa",
+      "display": "le hoi phao hoa",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "199": {
+      "name": "le hoi roóng poọc",
+      "display": "le hoi Roóng Poọc",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "200": {
+      "name": "le hoi sene dolta",
+      "display": "le hoi Sene Dolta",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "201": {
+      "name": "le hoi tinh yêu",
+      "display": "le hoi tinh yêu",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "202": {
+      "name": "le hoi óc om bóc",
+      "display": "le hoi Óc Om Bóc",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "203": {
+      "name": "le hoi đen hùng",
+      "display": "le hoi đen Hùng",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "204": {
+      "name": "le hoi đua thuyen",
+      "display": "le hoi đua thuyen",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "205": {
+      "name": "le quốc khanh",
+      "display": "le Quốc khanh",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "206": {
+      "name": "ma lai festival",
+      "display": "ma lai festival",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "207": {
+      "name": "ram thang bảy",
+      "display": "ram thang Bảy",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "208": {
+      "name": "ram thang giêng",
+      "display": "ram thang Giêng",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "209": {
+      "name": "tet han thực",
+      "display": "tet Han thực",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "210": {
+      "name": "tet nguyên đan việt nam",
+      "display": "Tet Nguyên Đan Việt Nam",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "211": {
+      "name": "tet trung thu",
+      "display": "tet Trung thu",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "212": {
+      "name": "tet đoan ngọ",
+      "display": "tet Đoan ngọ",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "213": {
+      "name": "trung thu việt nam",
+      "display": "Trung thu Việt Nam",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "214": {
+      "name": "valentine việt nam",
+      "display": "Valentine Việt Nam",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "215": {
+      "name": "vu lan festival",
+      "display": "Vu Lan festival",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "216": {
+      "name": "đam cuới việt nam",
+      "display": "đam cuới Việt Nam",
+      "category": "le_hoi",
+      "parent_id": 4
+    },
+    "217": {
+      "name": "bamboo flute vietnam",
+      "display": "bamboo flute Vietnam",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "218": {
+      "name": "chiêng đồng",
+      "display": "chiêng đồng",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "219": {
+      "name": "chuông chùa",
+      "display": "chuông chùa",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "220": {
+      "name": "cồng chiêng",
+      "display": "cồng chiêng",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "221": {
+      "name": "dan co",
+      "display": "dan co",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "222": {
+      "name": "ken bau vietnam",
+      "display": "ken bau Vietnam",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "223": {
+      "name": "kèn bầu",
+      "display": "kèn bầu",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "224": {
+      "name": "kèn la",
+      "display": "kèn la",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "225": {
+      "name": "moon lute",
+      "display": "moon lute",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "226": {
+      "name": "musical vietnam",
+      "display": "musical Vietnam",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "227": {
+      "name": "mõ go",
+      "display": "mõ go",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "228": {
+      "name": "sao kèn",
+      "display": "sao kèn",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "229": {
+      "name": "sao mọi",
+      "display": "sao mọi",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "230": {
+      "name": "sao pi",
+      "display": "sao pi",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "231": {
+      "name": "sao trúc",
+      "display": "sao trúc",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "232": {
+      "name": "sao đieu",
+      "display": "sao đieu",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "233": {
+      "name": "trống chầu",
+      "display": "trống chầu",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "234": {
+      "name": "trống com",
+      "display": "trống com",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "235": {
+      "name": "trống cơm",
+      "display": "trống cơm",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "236": {
+      "name": "trống việt nam",
+      "display": "trống Việt Nam",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "237": {
+      "name": "trống đồng",
+      "display": "trống đồng",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "238": {
+      "name": "vietnamese zither",
+      "display": "Vietnamese zither",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "239": {
+      "name": "đan bầu việt nam",
+      "display": "đan bầu Việt Nam",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "240": {
+      "name": "đan bầu đoc huyen",
+      "display": "đan bầu đoc huyen",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "241": {
+      "name": "đan ghi ta việt nam",
+      "display": "đan ghi ta Việt Nam",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "242": {
+      "name": "đan k'ni",
+      "display": "đan K'ni",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "243": {
+      "name": "đan nguyệt",
+      "display": "đan nguyệt",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "244": {
+      "name": "đan nhị",
+      "display": "đan nhị",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "245": {
+      "name": "đan sen",
+      "display": "đan sen",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "246": {
+      "name": "đan t'rung",
+      "display": "đan T'rung",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "247": {
+      "name": "đan tam thập lục",
+      "display": "đan tam thập lục",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "248": {
+      "name": "đan thập lục",
+      "display": "đan thập lục",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "249": {
+      "name": "đan tranh",
+      "display": "đan tranh",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "250": {
+      "name": "đan trung",
+      "display": "đan TRung",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "251": {
+      "name": "đan ty ba",
+      "display": "đan ty ba",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "252": {
+      "name": "đan đay vietnamese",
+      "display": "đan đay Vietnamese",
+      "category": "nhac_cu",
+      "parent_id": 5
+    },
+    "253": {
+      "name": "ba be lake",
+      "display": "Ba Be lake",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "254": {
+      "name": "biển hạ long",
+      "display": "biển Hạ Long",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "255": {
+      "name": "biển nha trang",
+      "display": "biển Nha Trang",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "256": {
+      "name": "biển quy nhon",
+      "display": "biển Quy Nhon",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "257": {
+      "name": "biển sầm sơn",
+      "display": "biển Sầm Sơn",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "258": {
+      "name": "biển vung tau",
+      "display": "biển Vung Tau",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "259": {
+      "name": "biển đa nẵng",
+      "display": "biển Đa Nẵng",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "260": {
+      "name": "cao nguyên đồng văn",
+      "display": "cao nguyên Đồng Văn",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "261": {
+      "name": "cần thơ floating market",
+      "display": "Cần Thơ floating market",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "262": {
+      "name": "cồn thoi son",
+      "display": "cồn Thoi Son",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "263": {
+      "name": "delta sông mekong",
+      "display": "delta sông Mekong",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "264": {
+      "name": "hoi an ancient town",
+      "display": "Hoi An ancient town",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "265": {
+      "name": "hạ long bay caves",
+      "display": "Hạ Long Bay caves",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "266": {
+      "name": "hồ guơm",
+      "display": "Hồ Guơm",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "267": {
+      "name": "hồ tây ha noi",
+      "display": "Hồ Tây Ha Noi",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "268": {
+      "name": "mountain vietnam",
+      "display": "mountain Vietnam",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "269": {
+      "name": "mui né sand dunes",
+      "display": "Mui Né sand dunes",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "270": {
+      "name": "muong hoa valley",
+      "display": "Muong Hoa valley",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "271": {
+      "name": "ninh binh landscape",
+      "display": "Ninh Binh landscape",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "272": {
+      "name": "núi phan xi păng",
+      "display": "núi Phan Xi Păng",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "273": {
+      "name": "phong nha cave",
+      "display": "Phong Nha cave",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "274": {
+      "name": "rice field vietnam",
+      "display": "rice field Vietnam",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "275": {
+      "name": "rung ngập mặn cần gio",
+      "display": "rung ngập mặn Cần Gio",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "276": {
+      "name": "rung tram chim",
+      "display": "rung Tram Chim",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "277": {
+      "name": "ruong bậc thang sapa",
+      "display": "ruong bậc thang Sapa",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "278": {
+      "name": "sunrise vietnam",
+      "display": "sunrise Vietnam",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "279": {
+      "name": "sunset vietnam",
+      "display": "sunset Vietnam",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "280": {
+      "name": "sông huơng",
+      "display": "sông Huơng",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "281": {
+      "name": "sông hồng",
+      "display": "sông Hồng",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "282": {
+      "name": "sông mekong",
+      "display": "sông Mekong",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "283": {
+      "name": "sông thu bồn",
+      "display": "sông Thu Bồn",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "284": {
+      "name": "tam cốc",
+      "display": "Tam Cốc",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "285": {
+      "name": "thac ban giốc",
+      "display": "thac Ban Giốc",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "286": {
+      "name": "thac elephant",
+      "display": "thac Elephant",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "287": {
+      "name": "thac pongour",
+      "display": "thac Pongour",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "288": {
+      "name": "thac sekumpul",
+      "display": "thac Sekumpul",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "289": {
+      "name": "vuon quốc gia cúc phuơng",
+      "display": "vuon quốc gia Cúc Phuơng",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "290": {
+      "name": "vuon quốc gia u minh",
+      "display": "vuon quốc gia U Minh",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "291": {
+      "name": "vuon quốc gia yok đôn",
+      "display": "vuon quốc gia Yok Đôn",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "292": {
+      "name": "vịnh hạ long",
+      "display": "vịnh Hạ Long",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "293": {
+      "name": "đa lạt hills",
+      "display": "Đa Lạt hills",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "294": {
+      "name": "đảo cat ba",
+      "display": "đảo Cat Ba",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "295": {
+      "name": "đảo phú quốc",
+      "display": "đảo Phú Quốc",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "296": {
+      "name": "đồi cat mui né",
+      "display": "đồi cat Mui Né",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "297": {
+      "name": "đồi chè moc châu",
+      "display": "đồi chè Moc Châu",
+      "category": "phong_canh",
+      "parent_id": 6
+    },
+    "298": {
+      "name": "ban no",
+      "display": "ban no",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "299": {
+      "name": "boxing vietnam",
+      "display": "boxing Vietnam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "300": {
+      "name": "bóng ban việt nam",
+      "display": "bóng ban Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "301": {
+      "name": "bóng chuyen bai biển việt nam",
+      "display": "bóng chuyen bai biển Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "302": {
+      "name": "bóng rổ đuong phố việt nam",
+      "display": "bóng rổ đuong phố Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "303": {
+      "name": "bóng đa phong trao việt nam",
+      "display": "bóng đa phong trao Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "304": {
+      "name": "bơi loi việt nam",
+      "display": "bơi loi Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "305": {
+      "name": "co tuớng việt nam",
+      "display": "co tuớng Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "306": {
+      "name": "côn nhị khúc",
+      "display": "côn nhị khúc",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "307": {
+      "name": "cầu lông việt nam",
+      "display": "cầu lông Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "308": {
+      "name": "cầu mây việt nam",
+      "display": "cầu mây Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "309": {
+      "name": "cử tạ việt nam",
+      "display": "cử tạ Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "310": {
+      "name": "diving vietnam",
+      "display": "diving Vietnam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "311": {
+      "name": "gymnastics vietnam",
+      "display": "gymnastics Vietnam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "312": {
+      "name": "judo việt nam",
+      "display": "judo Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "313": {
+      "name": "karatedo việt nam",
+      "display": "karatedo Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "314": {
+      "name": "kickboxing vietnam",
+      "display": "kickboxing Vietnam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "315": {
+      "name": "kim khi",
+      "display": "kim khi",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "316": {
+      "name": "lân su rồng thi đấu",
+      "display": "lân su rồng thi đấu",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "317": {
+      "name": "marathon vietnam",
+      "display": "marathon Vietnam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "318": {
+      "name": "mma vietnam",
+      "display": "MMA Vietnam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "319": {
+      "name": "muay việt nam",
+      "display": "muay Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "320": {
+      "name": "quyen anh việt nam",
+      "display": "quyen anh Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "321": {
+      "name": "taekwondo việt nam",
+      "display": "taekwondo Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "322": {
+      "name": "tennis việt nam",
+      "display": "tennis Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "323": {
+      "name": "thai cực quyen việt nam",
+      "display": "thai cực quyen Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "324": {
+      "name": "vovinam biểu dien",
+      "display": "vovinam biểu dien",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "325": {
+      "name": "võ binh định",
+      "display": "võ Binh Định",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "326": {
+      "name": "võ cổ truyen việt nam",
+      "display": "võ cổ truyen Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "327": {
+      "name": "võ tây sơn",
+      "display": "võ Tây Sơn",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "328": {
+      "name": "vật cổ truyen việt nam",
+      "display": "vật cổ truyen Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "329": {
+      "name": "wrestling vietnam",
+      "display": "wrestling Vietnam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "330": {
+      "name": "đanh gậy truyen thống",
+      "display": "đanh gậy truyen thống",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "331": {
+      "name": "đien kinh sea games việt nam",
+      "display": "đien kinh SEA Games Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "332": {
+      "name": "đua bò bảy núi",
+      "display": "đua bò Bảy Núi",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "333": {
+      "name": "đua ghe ngo",
+      "display": "đua ghe ngo",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "334": {
+      "name": "đua thuyen kayak hạ long",
+      "display": "đua thuyen kayak Hạ Long",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "335": {
+      "name": "đua thuyen rồng việt nam",
+      "display": "đua thuyen rồng Việt Nam",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "336": {
+      "name": "đua xe đạp",
+      "display": "đua xe đạp",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "337": {
+      "name": "đẩy gậy",
+      "display": "đẩy gậy",
+      "category": "the_thao_truyen_thong",
+      "parent_id": 7
+    },
+    "338": {
+      "name": "bronze casting",
+      "display": "bronze casting",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "339": {
+      "name": "ceramic hue",
+      "display": "ceramic Hue",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "340": {
+      "name": "che tac bạc",
+      "display": "che tac bạc",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "341": {
+      "name": "chieu cói",
+      "display": "chieu cói",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "342": {
+      "name": "chạm go",
+      "display": "chạm go",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "343": {
+      "name": "chạm khac",
+      "display": "chạm khac",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "344": {
+      "name": "dệt thảm",
+      "display": "dệt thảm",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "345": {
+      "name": "giấy dó",
+      "display": "giấy dó",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "346": {
+      "name": "gốm chu đậu",
+      "display": "gốm Chu Đậu",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "347": {
+      "name": "gốm phù lang",
+      "display": "gốm Phù Lang",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "348": {
+      "name": "gốm su bat trang",
+      "display": "gốm su Bat Trang",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "349": {
+      "name": "khac chữ han",
+      "display": "khac chữ Han",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "350": {
+      "name": "khảm trai",
+      "display": "khảm trai",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "351": {
+      "name": "kẹo dân gian",
+      "display": "kẹo dân gian",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "352": {
+      "name": "lacquer việt nam",
+      "display": "lacquer Việt Nam",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "353": {
+      "name": "lam banh dẻo",
+      "display": "lam banh dẻo",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "354": {
+      "name": "lam banh in",
+      "display": "lam banh in",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "355": {
+      "name": "lam huơng",
+      "display": "lam huơng",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "356": {
+      "name": "mây tre đan",
+      "display": "mây tre đan",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "357": {
+      "name": "múa rối nuớc",
+      "display": "múa rối nuớc",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "358": {
+      "name": "mặt nạ dân gian",
+      "display": "mặt nạ dân gian",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "359": {
+      "name": "nón la thu công",
+      "display": "nón la thu công",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "360": {
+      "name": "painting on silk",
+      "display": "painting on silk",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "361": {
+      "name": "puppet water",
+      "display": "puppet water",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "362": {
+      "name": "rối nuớc việt nam",
+      "display": "rối nuớc Việt Nam",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "363": {
+      "name": "silk painting vietnam",
+      "display": "silk painting Vietnam",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "364": {
+      "name": "su hue",
+      "display": "su Hue",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "365": {
+      "name": "sơn mai việt nam",
+      "display": "sơn mai Việt Nam",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "366": {
+      "name": "thêu việt nam",
+      "display": "thêu Việt Nam",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "367": {
+      "name": "thảm cói",
+      "display": "thảm cói",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "368": {
+      "name": "thổ cẩm dệt",
+      "display": "thổ cẩm dệt",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "369": {
+      "name": "trang suc dân toc",
+      "display": "trang suc dân toc",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "370": {
+      "name": "tranh lụa",
+      "display": "tranh lụa",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "371": {
+      "name": "tranh sơn mai",
+      "display": "tranh sơn mai",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "372": {
+      "name": "tranh đông hồ",
+      "display": "tranh Đông Hồ",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "373": {
+      "name": "tuợng go",
+      "display": "tuợng go",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "374": {
+      "name": "tuợng đa",
+      "display": "tuợng đa",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "375": {
+      "name": "wood carving",
+      "display": "wood carving",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "376": {
+      "name": "đa my nghệ",
+      "display": "đa my nghệ",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "377": {
+      "name": "đan lat",
+      "display": "đan lat",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "378": {
+      "name": "điêu khac go",
+      "display": "điêu khac go",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "379": {
+      "name": "đúc đồng",
+      "display": "đúc đồng",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "380": {
+      "name": "đồ bạc",
+      "display": "đồ bạc",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "381": {
+      "name": "đồ đồng",
+      "display": "đồ đồng",
+      "category": "thu_cong_my_nghe",
+      "parent_id": 8
+    },
+    "382": {
+      "name": "ao ba ba",
+      "display": "ao ba ba",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "383": {
+      "name": "ao choang lemur",
+      "display": "ao choang lemur",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "384": {
+      "name": "ao dai cach tân",
+      "display": "ao dai cach tân",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "385": {
+      "name": "ao dai cuới",
+      "display": "ao dai cuới",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "386": {
+      "name": "ao dai học sinh",
+      "display": "ao dai học sinh",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "387": {
+      "name": "ao dai nam",
+      "display": "ao dai nam",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "388": {
+      "name": "ao dai trẻ em",
+      "display": "ao dai trẻ em",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "389": {
+      "name": "ao dai việt nam",
+      "display": "ao dai Việt Nam",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "390": {
+      "name": "ao gấm hue",
+      "display": "ao gấm Hue",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "391": {
+      "name": "ao tu thân",
+      "display": "ao tu thân",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "392": {
+      "name": "ao yem truyen thống",
+      "display": "ao yem truyen thống",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "393": {
+      "name": "dây chuyen bạc",
+      "display": "dây chuyen bạc",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "394": {
+      "name": "giay go",
+      "display": "giay go",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "395": {
+      "name": "khuyên tai dân toc",
+      "display": "khuyên tai dân toc",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "396": {
+      "name": "khăn piêu thai",
+      "display": "khăn piêu Thai",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "397": {
+      "name": "khăn piêu đầu",
+      "display": "khăn piêu đầu",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "398": {
+      "name": "khăn ran nam bo",
+      "display": "khăn ran Nam Bo",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "399": {
+      "name": "khăn thổ cẩm",
+      "display": "khăn thổ cẩm",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "400": {
+      "name": "khăn đóng hue",
+      "display": "khăn đóng Hue",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "401": {
+      "name": "nón bai thơ",
+      "display": "nón bai thơ",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "402": {
+      "name": "nón la việt nam",
+      "display": "nón la Việt Nam",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "403": {
+      "name": "nón nón la hue",
+      "display": "nón nón la Hue",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "404": {
+      "name": "nón quai thao",
+      "display": "nón quai thao",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "405": {
+      "name": "sarong chăm",
+      "display": "sarong Chăm",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "406": {
+      "name": "that lung thổ cẩm",
+      "display": "that lung thổ cẩm",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "407": {
+      "name": "thổ cẩm",
+      "display": "thổ cẩm",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "408": {
+      "name": "trang phục chăm",
+      "display": "trang phục Chăm",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "409": {
+      "name": "trang phục cơ tu",
+      "display": "trang phục Cơ Tu",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "410": {
+      "name": "trang phục dao",
+      "display": "trang phục Dao",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "411": {
+      "name": "trang phục dân toc",
+      "display": "trang phục dân toc",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "412": {
+      "name": "trang phục giay",
+      "display": "trang phục Giay",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "413": {
+      "name": "trang phục hmông",
+      "display": "trang phục HMông",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "414": {
+      "name": "trang phục khmer",
+      "display": "trang phục Khmer",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "415": {
+      "name": "trang phục la chi",
+      "display": "trang phục La Chi",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "416": {
+      "name": "trang phục muong",
+      "display": "trang phục Muong",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "417": {
+      "name": "trang phục nùng",
+      "display": "trang phục Nùng",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "418": {
+      "name": "trang phục tay",
+      "display": "trang phục Tay",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "419": {
+      "name": "trang phục ê đê",
+      "display": "trang phục Ê Đê",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "420": {
+      "name": "turban chăm",
+      "display": "turban Chăm",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "421": {
+      "name": "túi thổ cẩm",
+      "display": "túi thổ cẩm",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "422": {
+      "name": "vay thổ cẩm",
+      "display": "vay thổ cẩm",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "423": {
+      "name": "vòng cổ hmông",
+      "display": "vòng cổ HMông",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "424": {
+      "name": "vòng tay bạc",
+      "display": "vòng tay bạc",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "425": {
+      "name": "yem đao",
+      "display": "yem đao",
+      "category": "trang_phuc",
+      "parent_id": 9
+    },
+    "426": {
+      "name": "ban bi",
+      "display": "ban bi",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "427": {
+      "name": "buffalo fighting",
+      "display": "buffalo fighting",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "428": {
+      "name": "bơi sông",
+      "display": "bơi sông",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "429": {
+      "name": "bịt mat bat dê",
+      "display": "bịt mat bat dê",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "430": {
+      "name": "chơi chuyen",
+      "display": "chơi chuyen",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "431": {
+      "name": "chơi lò cò",
+      "display": "chơi lò cò",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "432": {
+      "name": "chơi đan",
+      "display": "chơi đan",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "433": {
+      "name": "chọi trâu",
+      "display": "chọi trâu",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "434": {
+      "name": "co nguoi",
+      "display": "co nguoi",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "435": {
+      "name": "cockfighting vietnam",
+      "display": "cockfighting Vietnam",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "436": {
+      "name": "hat dân ca",
+      "display": "hat dân ca",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "437": {
+      "name": "hide seek vietnam",
+      "display": "hide seek Vietnam",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "438": {
+      "name": "hoi vật lang",
+      "display": "hoi vật lang",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "439": {
+      "name": "jump rope vietnam",
+      "display": "jump rope Vietnam",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "440": {
+      "name": "kites flying vietnam",
+      "display": "kites flying Vietnam",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "441": {
+      "name": "kéo co việt nam",
+      "display": "kéo co Việt Nam",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "442": {
+      "name": "kể chuyện",
+      "display": "kể chuyện",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "443": {
+      "name": "marbles vietnam",
+      "display": "marbles Vietnam",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "444": {
+      "name": "múa lân trẻ em",
+      "display": "múa lân trẻ em",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "445": {
+      "name": "múa rồng",
+      "display": "múa rồng",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "446": {
+      "name": "nhảy dây truyen thống",
+      "display": "nhảy dây truyen thống",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "447": {
+      "name": "nhảy sạp",
+      "display": "nhảy sạp",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "448": {
+      "name": "ném còn",
+      "display": "ném còn",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "449": {
+      "name": "ném ga bông",
+      "display": "ném ga bông",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "450": {
+      "name": "seesaw vietnam",
+      "display": "seesaw Vietnam",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "451": {
+      "name": "spinning top vietnam",
+      "display": "spinning top Vietnam",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "452": {
+      "name": "thả dieu",
+      "display": "thả dieu",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "453": {
+      "name": "thả vòng tre",
+      "display": "thả vòng tre",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "454": {
+      "name": "thổi kèn",
+      "display": "thổi kèn",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "455": {
+      "name": "trèo cây",
+      "display": "trèo cây",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "456": {
+      "name": "trò chơi dân gian việt nam",
+      "display": "trò chơi dân gian Việt Nam",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "457": {
+      "name": "tung còn",
+      "display": "tung còn",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "458": {
+      "name": "wrestling traditional",
+      "display": "wrestling traditional",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "459": {
+      "name": "ô ăn quan",
+      "display": "ô ăn quan",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "460": {
+      "name": "đa cầu",
+      "display": "đa cầu",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "461": {
+      "name": "đanh chuyen",
+      "display": "đanh chuyen",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "462": {
+      "name": "đanh khăng",
+      "display": "đanh khăng",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "463": {
+      "name": "đanh quay tre",
+      "display": "đanh quay tre",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "464": {
+      "name": "đanh quay truyen thống",
+      "display": "đanh quay truyen thống",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "465": {
+      "name": "đanh trống",
+      "display": "đanh trống",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "466": {
+      "name": "đanh đao",
+      "display": "đanh đao",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "467": {
+      "name": "đi ca kheo",
+      "display": "đi ca kheo",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "468": {
+      "name": "đu tiên",
+      "display": "đu tiên",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "469": {
+      "name": "đua thuyen",
+      "display": "đua thuyen",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "470": {
+      "name": "đập niêu",
+      "display": "đập niêu",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "471": {
+      "name": "đọc thơ",
+      "display": "đọc thơ",
+      "category": "tro_choi_dan_gian",
+      "parent_id": 10
+    },
+    "472": {
+      "name": "ca hue",
+      "display": "ca Hue",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "473": {
+      "name": "ca trù performance",
+      "display": "Ca trù performance",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "474": {
+      "name": "chèo opera",
+      "display": "Chèo opera",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "475": {
+      "name": "cải luơng",
+      "display": "Cải luơng",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "476": {
+      "name": "dragon dance",
+      "display": "dragon dance",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "477": {
+      "name": "dân ca quan họ",
+      "display": "dân ca quan họ",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "478": {
+      "name": "folk tales vietnam",
+      "display": "folk tales Vietnam",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "479": {
+      "name": "folklore vietnam",
+      "display": "folklore Vietnam",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "480": {
+      "name": "hat chèo",
+      "display": "hat chèo",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "481": {
+      "name": "hat chầu văn",
+      "display": "hat chầu văn",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "482": {
+      "name": "hat dân ca",
+      "display": "hat dân ca",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "483": {
+      "name": "hat quan họ bac ninh",
+      "display": "hat quan họ Bac Ninh",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "484": {
+      "name": "hat ru",
+      "display": "hat ru",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "485": {
+      "name": "hat soong cọ",
+      "display": "hat soong cọ",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "486": {
+      "name": "hat văn",
+      "display": "hat văn",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "487": {
+      "name": "hat văn ritual",
+      "display": "hat văn ritual",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "488": {
+      "name": "hat xoan",
+      "display": "hat xoan",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "489": {
+      "name": "hò khoan",
+      "display": "hò khoan",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "490": {
+      "name": "hò nghệ tinh",
+      "display": "hò Nghệ Tinh",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "491": {
+      "name": "lion dance vietnam",
+      "display": "lion dance Vietnam",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "492": {
+      "name": "múa bóng roi",
+      "display": "múa bóng roi",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "493": {
+      "name": "múa lụa",
+      "display": "múa lụa",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "494": {
+      "name": "múa rối nuớc",
+      "display": "múa rối nuớc",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "495": {
+      "name": "múa sạp",
+      "display": "múa sạp",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "496": {
+      "name": "múa xoang",
+      "display": "múa xoang",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "497": {
+      "name": "puppet show vietnam",
+      "display": "puppet show Vietnam",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "498": {
+      "name": "quan họ singing",
+      "display": "quan họ singing",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "499": {
+      "name": "rối nuớc thăng long",
+      "display": "rối nuớc Thăng Long",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "500": {
+      "name": "traditional dance",
+      "display": "traditional dance",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "501": {
+      "name": "traditional storytelling",
+      "display": "traditional storytelling",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "502": {
+      "name": "tuồng classical opera",
+      "display": "Tuồng classical opera",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "503": {
+      "name": "vi giặm",
+      "display": "vi giặm",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "504": {
+      "name": "vietnamese folk songs",
+      "display": "Vietnamese folk songs",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "505": {
+      "name": "water puppets vietnam",
+      "display": "water puppets Vietnam",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    },
+    "506": {
+      "name": "xẩm singing",
+      "display": "xẩm singing",
+      "category": "van_hoa_dan_gian",
+      "parent_id": 11
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "epoch": 11,
+  "val_loss": 1.8114803000986925,
+  "n": 4255,
+  "cat_acc": 0.8018801410105758,
+  "cat_macro_precision": 0.7980464010989317,
+  "cat_macro_recall": 0.7982054228769075,
+  "cat_macro_f1": 0.7973858486334303,
+  "obj_acc": 0.5786133960047003,
+  "obj_macro_f1": 0.5604291530334189,
+  "obj_top5": 0.8524089306698003,
+  "cat_acc_from_joint": 0.81786133960047,
+  "obj_acc_topdown": 0.5626321974148061,
+  "obj_acc_flat": 0.4380728554641598,
+  "obj_acc_given_cat_correct": 0.6957796014067995,
+  "flat_hierarchy_consistency": 0.5287896592244419
+}

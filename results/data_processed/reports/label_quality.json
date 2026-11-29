@@ -1,0 +1,200 @@
+{
+  "n_records": 28484,
+  "n_unique_uid": 28484,
+  "duplicate_uids": [],
+  "n_duplicate_uids": 0,
+  "unparsable_paths": [],
+  "n_unparsable_paths": 0,
+  "category_field_mismatch": [],
+  "n_category_field_mismatch": 0,
+  "keyword_field_mismatch": [
+    [
+      "data/images/nhac_cu/đan_T'rung/000007.jpg",
+      "đan TRung"
+    ],
+    [
+      "data/images/nhac_cu/đan_K'ni/000007.jpg",
+      "đan Kni"
+    ],
+    [
+      "data/images/nhac_cu/đan_K'ni/000027.jpg",
+      "đan Kni"
+    ],
+    [
+      "data/images/nhac_cu/đan_T'rung/000018.jpg",
+      "đan TRung"
+    ],
+    [
+      "data/images/nhac_cu/đan_K'ni/000019.jpg",
+      "đan Kni"
+    ],
+    [
+      "data/images/nhac_cu/đan_T'rung/000009.jpg",
+      "đan TRung"
+    ],
+    [
+      "data/images/nhac_cu/đan_K'ni/000005.jpg",
+      "đan Kni"
+    ],
+    [
+      "data/images/nhac_cu/đan_K'ni/000012.jpg",
+      "đan Kni"
+    ],
+    [
+      "data/images/nhac_cu/đan_K'ni/000029.jpg",
+      "đan Kni"
+    ],
+    [
+      "data/images/nhac_cu/đan_K'ni/000004.jpg",
+      "đan Kni"
+    ],
+    [
+      "data/images/nhac_cu/đan_T'rung/000001.jpg",
+      "đan TRung"
+    ],
+    [
+      "data/images/nhac_cu/đan_T'rung/000043.jpg",
+      "đan TRung"
+    ],
+    [
+      "data/images/nhac_cu/đan_K'ni/000035.png",
+      "đan Kni"
+    ],
+    [
+      "data/images/nhac_cu/đan_K'ni/000026.jpg",
+      "đan Kni"
+    ],
+    [
+      "data/images/nhac_cu/đan_T'rung/000040.jpg",
+      "đan TRung"
+    ]
+  ],
+  "n_keyword_field_mismatch": 85,
+  "missing_fields": {},
+  "object_names_in_multiple_categories": {
+    "hat dân ca": [
+      "tro_choi_dan_gian",
+      "van_hoa_dan_gian"
+    ],
+    "chợ đồng xuân": [
+      "doi_song_hang_ngay",
+      "kien_truc"
+    ],
+    "múa rối nuớc": [
+      "thu_cong_my_nghe",
+      "van_hoa_dan_gian"
+    ]
+  },
+  "accent_variant_objects": [
+    [
+      "trống com",
+      "trống cơm"
+    ]
+  ],
+  "possible_typo_pairs": [
+    [
+      "trang_phuc",
+      "trang phục dao",
+      "trang phục tay"
+    ],
+    [
+      "trang_phuc",
+      "trang phục giay",
+      "trang phục tay"
+    ],
+    [
+      "trang_phuc",
+      "trang phục hmông",
+      "trang phục muong"
+    ],
+    [
+      "trang_phuc",
+      "trang phục muong",
+      "trang phục nùng"
+    ],
+    [
+      "thu_cong_my_nghe",
+      "tuợng đa",
+      "tuợng go"
+    ],
+    [
+      "am_thuc",
+      "banh bao",
+      "banh day"
+    ],
+    [
+      "am_thuc",
+      "banh bao",
+      "banh gai"
+    ],
+    [
+      "am_thuc",
+      "banh bao",
+      "banh gio"
+    ],
+    [
+      "am_thuc",
+      "banh bao",
+      "banh ran"
+    ],
+    [
+      "am_thuc",
+      "banh bao",
+      "banh xèo"
+    ],
+    [
+      "am_thuc",
+      "banh chay",
+      "banh day"
+    ],
+    [
+      "am_thuc",
+      "banh day",
+      "banh gai"
+    ],
+    [
+      "am_thuc",
+      "banh day",
+      "banh ran"
+    ],
+    [
+      "am_thuc",
+      "banh flan",
+      "banh ran"
+    ],
+    [
+      "am_thuc",
+      "banh gai",
+      "banh gio"
+    ]
+  ],
+  "n_possible_typo_pairs": 32,
+  "images_per_object": {
+    "n_objects": 507,
+    "min": 1,
+    "median": 57,
+    "max": 70,
+    "n_objects_lt_10": 1
+  },
+  "taxonomy_errors": [],
+  "n_categories": 12,
+  "n_objects": 507,
+  "n_missing_images_on_disk": 85,
+  "missing_images_examples": [
+    "images/nhac_cu/đan_T'rung/000007.jpg",
+    "images/nhac_cu/đan_K'ni/000007.jpg",
+    "images/nhac_cu/đan_K'ni/000027.jpg",
+    "images/nhac_cu/đan_T'rung/000018.jpg",
+    "images/nhac_cu/đan_K'ni/000019.jpg",
+    "images/nhac_cu/đan_T'rung/000009.jpg",
+    "images/nhac_cu/đan_K'ni/000005.jpg",
+    "images/nhac_cu/đan_K'ni/000012.jpg",
+    "images/nhac_cu/đan_K'ni/000029.jpg",
+    "images/nhac_cu/đan_K'ni/000004.jpg",
+    "images/nhac_cu/đan_T'rung/000001.jpg",
+    "images/nhac_cu/đan_T'rung/000043.jpg",
+    "images/nhac_cu/đan_K'ni/000035.png",
+    "images/nhac_cu/đan_K'ni/000026.jpg",
+    "images/nhac_cu/đan_T'rung/000040.jpg"
+  ]
+}

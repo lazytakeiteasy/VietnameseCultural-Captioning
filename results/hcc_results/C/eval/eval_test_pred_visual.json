@@ -1,0 +1,35 @@
+{
+  "cond_source": "pred",
+  "decode": "joint",
+  "n": 500,
+  "BLEU-1": 0.4293484343680763,
+  "BLEU-2": 0.3350820357106704,
+  "BLEU-3": 0.2690697080992184,
+  "BLEU-4": 0.2201966679989671,
+  "METEOR_exact": 0.4148742908397487,
+  "ROUGE-L": 0.3770391143630142,
+  "CIDEr-D": 0.8049071941828833,
+  "avg_len_words": 43.166,
+  "repeat_4gram_rate": 4.979335756610068e-05,
+  "unique_caption_ratio": 0.998,
+  "object_name_mention_rate": 0.326,
+  "cls_obj_acc": 0.6,
+  "cls_cat_acc": 0.83,
+  "subset_obj_correct": {
+    "n": 300,
+    "BLEU-4": 0.23684337467066235,
+    "METEOR_exact": 0.4308525742191212,
+    "ROUGE-L": 0.3905808943222127,
+    "CIDEr-D": 0.9418630638327377,
+    "object_name_mention_rate": 0.4866666666666667
+  },
+  "subset_obj_wrong": {
+    "n": 200,
+    "BLEU-4": 0.19576551526862426,
+    "METEOR_exact": 0.39090686577069,
+    "ROUGE-L": 0.3567264444242162,
+    "CIDEr-D": 0.6239301438031429,
+    "object_name_mention_rate": 0.085
+  },
+  "caption_type": "visual"
+}

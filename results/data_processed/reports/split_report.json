@@ -1,0 +1,159 @@
+{
+  "split_stats": {
+    "train": {
+      "n_images": 19875,
+      "n_objects": 504,
+      "min_per_object": 8,
+      "n_with_captions": 19875
+    },
+    "val": {
+      "n_images": 4255,
+      "n_objects": 505,
+      "min_per_object": 1,
+      "n_with_captions": 4255,
+      "objects_not_in_train": [
+        250
+      ]
+    },
+    "test": {
+      "n_images": 4269,
+      "n_objects": 502,
+      "min_per_object": 1,
+      "n_with_captions": 4269,
+      "objects_not_in_train": []
+    },
+    "objects_total": 507,
+    "objects_without_val_or_test": [
+      "đan K'ni",
+      "đan T'rung"
+    ]
+  },
+  "official": {
+    "sizes": {
+      "train": 19875,
+      "val": 4255,
+      "test": 4269
+    },
+    "uid_overlap": {
+      "train&val": 0,
+      "train&test": 0,
+      "val&test": 0
+    },
+    "hamming_threshold": 4,
+    "n_near_dup_pairs_total": 5360,
+    "near_dup_pairs_across_splits": {
+      "train&val": 1080,
+      "test&train": 1308,
+      "test&val": 328
+    },
+    "frac_eval_images_with_near_dup_in_train": {
+      "val": 0.0926,
+      "test": 0.0984
+    },
+    "examples": [
+      [
+        "images/le_hoi/le_hoi_chọi_trâu/000008.jpg",
+        "images/tro_choi_dan_gian/chọi_trâu/000005.jpg",
+        0
+      ],
+      [
+        "images/trang_phuc/nón_nón_la_Hue/000029.jpg",
+        "images/thu_cong_my_nghe/nón_la_thu_công/000021.jpg",
+        0
+      ],
+      [
+        "images/van_hoa_dan_gian/hat_văn/000043.jpg",
+        "images/van_hoa_dan_gian/Vietnamese_folk_songs/000040.jpg",
+        0
+      ],
+      [
+        "images/van_hoa_dan_gian/water_puppets_Vietnam/000024.jpg",
+        "images/thu_cong_my_nghe/puppet_water/000031.jpg",
+        0
+      ],
+      [
+        "images/thu_cong_my_nghe/gốm_su_Bat_Trang/000007.jpg",
+        "images/am_thuc/ca_phê_phin/000058.jpg",
+        4
+      ],
+      [
+        "images/thu_cong_my_nghe/gốm_su_Bat_Trang/000007.jpg",
+        "images/nhac_cu/sao_đieu/000039.jpg",
+        4
+      ],
+      [
+        "images/trang_phuc/thổ_cẩm/000023.jpg",
+        "images/tro_choi_dan_gian/trèo_cây/000056.jpg",
+        4
+      ],
+      [
+        "images/van_hoa_dan_gian/múa_sạp/000002.jpg",
+        "images/tro_choi_dan_gian/nhảy_sạp/000002.jpg",
+        0
+      ],
+      [
+        "images/trang_phuc/khuyên_tai_dân_toc/000018.jpg",
+        "images/trang_phuc/ao_tu_thân/000032.jpg",
+        4
+      ],
+      [
+        "images/le_hoi/tet_Trung_thu/000094.jpg",
+        "images/le_hoi/Trung_thu_Việt_Nam/000007.jpg",
+        0
+      ]
+    ]
+  },
+  "n_uid_overlap_removed": 0,
+  "dropped": [
+    "images/nhac_cu/đan_T'rung/000007.jpg",
+    "images/nhac_cu/đan_K'ni/000007.jpg",
+    "images/nhac_cu/đan_K'ni/000027.jpg",
+    "images/nhac_cu/đan_T'rung/000018.jpg",
+    "images/nhac_cu/đan_K'ni/000019.jpg",
+    "images/nhac_cu/đan_T'rung/000009.jpg",
+    "images/nhac_cu/đan_K'ni/000005.jpg",
+    "images/nhac_cu/đan_K'ni/000012.jpg",
+    "images/nhac_cu/đan_K'ni/000029.jpg",
+    "images/nhac_cu/đan_K'ni/000004.jpg",
+    "images/nhac_cu/đan_T'rung/000001.jpg",
+    "images/nhac_cu/đan_T'rung/000043.jpg",
+    "images/nhac_cu/đan_K'ni/000035.png",
+    "images/nhac_cu/đan_K'ni/000026.jpg",
+    "images/nhac_cu/đan_T'rung/000040.jpg",
+    "images/nhac_cu/đan_T'rung/000031.jpg",
+    "images/nhac_cu/đan_K'ni/000032.png",
+    "images/nhac_cu/đan_T'rung/000033.jpg",
+    "images/nhac_cu/đan_K'ni/000022.jpg",
+    "images/nhac_cu/đan_K'ni/000033.jpg",
+    "images/nhac_cu/đan_K'ni/000031.jpg",
+    "images/nhac_cu/đan_K'ni/000042.jpg",
+    "images/nhac_cu/đan_T'rung/000036.jpg",
+    "images/nhac_cu/đan_T'rung/000030.jpg",
+    "images/nhac_cu/đan_K'ni/000038.jpg",
+    "images/nhac_cu/đan_K'ni/000003.jpg",
+    "images/nhac_cu/đan_T'rung/000038.jpg",
+    "images/nhac_cu/đan_T'rung/000034.jpg",
+    "images/nhac_cu/đan_T'rung/000014.png",
+    "images/nhac_cu/đan_T'rung/000019.jpg",
+    "images/nhac_cu/đan_T'rung/000017.jpg",
+    "images/nhac_cu/đan_T'rung/000003.jpg",
+    "images/nhac_cu/đan_T'rung/000027.jpg",
+    "images/nhac_cu/đan_T'rung/000024.jpg",
+    "images/nhac_cu/đan_T'rung/000005.jpg",
+    "images/nhac_cu/đan_K'ni/000030.jpg",
+    "images/nhac_cu/đan_K'ni/000024.png",
+    "images/nhac_cu/đan_T'rung/000037.jpg",
+    "images/nhac_cu/đan_K'ni/000016.jpg",
+    "images/nhac_cu/đan_K'ni/000036.jpg",
+    "images/nhac_cu/đan_T'rung/000039.jpg",
+    "images/nhac_cu/đan_K'ni/000017.png",
+    "images/nhac_cu/đan_T'rung/000016.jpg",
+    "images/nhac_cu/đan_T'rung/000042.jpg",
+    "images/nhac_cu/đan_K'ni/000013.jpg",
+    "images/nhac_cu/đan_K'ni/000041.png",
+    "images/nhac_cu/đan_T'rung/000022.jpg",
+    "images/nhac_cu/đan_K'ni/000015.jpg",
+    "images/nhac_cu/đan_K'ni/000011.jpg",
+    "images/nhac_cu/đan_K'ni/000037.jpg"
+  ]
+}

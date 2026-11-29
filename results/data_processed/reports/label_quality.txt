@@ -1,0 +1,15 @@
+=== BÁO CÁO CHẤT LƯỢNG DỮ LIỆU / NHÃN ===
+  Số bản ghi                          : 28484
+  Số uid duy nhất                     : 28484
+  uid bị trùng                        : 0
+  Đường dẫn không parse được          : 0
+  Lệch trường category vs thư mục     : 0
+  Lệch trường keyword vs thư mục      : 85
+  Số category / đối tượng             : 12 / 507
+  Ảnh thiếu trên đĩa                  : 85
+  Cặp tên nghi lỗi chính tả           : 32
+  Trường annotation thiếu: {}
+  Ảnh / đối tượng: {'n_objects': 507, 'min': 1, 'median': 57, 'max': 70, 'n_objects_lt_10': 1}
+  Tên đối tượng xuất hiện ở nhiều category (3): {'hat dân ca': ['tro_choi_dan_gian', 'van_hoa_dan_gian'], 'chợ đồng xuân': ['doi_song_hang_ngay', 'kien_truc'], 'múa rối nuớc': ['thu_cong_my_nghe', 'van_hoa_dan_gian']}
+  Biến thể dấu cùng đối tượng: [['trống com', 'trống cơm']]
+  Nghi lỗi chính tả (cần xem tay): [('trang_phuc', 'trang phục dao', 'trang phục tay'), ('trang_phuc', 'trang phục giay', 'trang phục tay'), ('trang_phuc', 'trang phục hmông', 'trang phục muong'), ('trang_phuc', 'trang phục muong', 'trang phục nùng'), ('thu_cong_my_nghe', 'tuợng đa', 'tuợng go'), ('am_thuc', 'banh bao', 'banh day'), ('am_thuc', 'banh bao', 'banh gai'), ('am_thuc', 'banh bao', 'banh gio'), ('am_thuc', 'banh bao', 'banh ran'), ('am_thuc', 'banh bao', 'banh xèo'), ('am_thuc', 'banh chay', 'banh day'), ('am_thuc', 'banh day', 'banh gai'), ('am_thuc', 'banh day', 'banh ran'), ('am_thuc', 'banh flan', 'banh ran'), ('am_thuc', 'banh gai', 'banh gio')]
